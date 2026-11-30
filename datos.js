@@ -34,7 +34,7 @@ const trabajadores = [
         cargo: "ASESOR COMERCIAL",
         edad: "35 años",
         area: "VENTAS",
-        activo: true,
+        activo: false,
         foto: "eduardo.jpg",
         ficha: "ficha_eduardo.pdf",
         // NUEVOS BOTONES ACTIVADOS PARA EDUARDO
