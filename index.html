@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
-<head> 
+<head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PBTHV697"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -19,290 +19,489 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ATESEG | Protección contra incendios en Santo Domingo</title>
-<meta name="description" content="Venta y recarga de extintores, instalación de sistemas contra incendios, detección y capacitación en Santo Domingo, Ecuador.">
+<title>ATESEG | Sistemas de seguridad contra incendios en Santo Domingo</title>
+<meta name="description" content="Venta y recarga de extintores, redes hidráulicas, rociadores, detección, alarmas, señalética y capacitación contra incendios en Santo Domingo de los Tsáchilas, Ecuador.">
+<meta name="theme-color" content="#0e0e0f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--red:#d22a12;--red-d:#a81d0a;--ink:#1a1412;--yel:#f5b800;--bg:#fafaf8;--bg2:#efedea;--grn:#1b8a4b;--line:#d9d5d0;--hz:repeating-linear-gradient(-45deg,#1a1412 0 14px,#f5b800 14px 28px)}
-[data-theme="dark"]{--bg:#12100e;--bg2:#1c1917;--ink:#f5f5f4;--line:#292524;--bg-card:#1c1917}
-[data-theme="light"]{--bg-card:#fff}
+/* =========================================================
+   ATESEG · Diseño técnico-industrial
+   Paleta: ROJO · NEGRO · BLANCO
+   ========================================================= */
+:root{
+  --red:#d7141e; --red-d:#a50e16; --red-l:#ff3b44;
+  --blk:#0e0e0f; --steel:#18191b; --steel-2:#222427; --steel-3:#2e3034;
+  --wht:#ffffff;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  --cond:'Barlow Condensed','Arial Narrow',sans-serif;
+  --hz:repeating-linear-gradient(-45deg,var(--red) 0 12px,var(--blk) 12px 24px);
+  --grid-d:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  --grid-l:linear-gradient(rgba(14,14,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,15,.05) 1px,transparent 1px);
+}
+[data-theme="light"]{--bg:#f3f3f1;--bg2:#ffffff;--card:#ffffff;--ink:#0e0e0f;--mute:#55585e;--line:#d4d4d1;--grid:var(--grid-l)}
+[data-theme="dark"]{--bg:#0e0e0f;--bg2:#141517;--card:#18191b;--ink:#f2f2f0;--mute:#a3a6ab;--line:#2e3034;--grid:var(--grid-d)}
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:'Barlow',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55; transition: background .3s, color .3s;}
-
-/* --- HERO ANIMADO HD --- */
-.hero {
-    position: relative;
-    color: #fff;
-    padding: 60px 0;
-    overflow: hidden;
-    z-index: 1;
-    background: linear-gradient(-45deg, #d22a12, #a81d0a, #1a1412, #0d2738);
-    background-size: 400% 400%;
-    animation: presionHidraulica 12s ease infinite;
-}
-.hero::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background-image: 
-        linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
-    background-size: 35px 35px;
-    z-index: -1;
-}
-@keyframes presionHidraulica {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-
-h1,h2,h3,.cond{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.05}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:'Barlow',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;transition:background .3s,color .3s}
+h1,h2,h3,.cond{font-family:var(--cond);line-height:1.02;letter-spacing:.2px}
 a{color:inherit}
-svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-.wrap{max-width:1150px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-.alt{background:var(--bg2)}
-.hz{height:15px;background:var(--hz)}
-h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:10px}
-.lead{max-width:60ch;color:inherit;opacity:0.85;margin-bottom:32px}
+img{max-width:100%}
+svg.i{width:1.05em;height:1.05em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;flex-shrink:0}
+:focus-visible{outline:3px solid var(--red-l);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.mono{font-family:var(--mono)}
+.hz{height:10px;background:var(--hz)}
 
-/* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;transition:all .2s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.2)}
-.btn-w{background:#fff;color:var(--red)}.btn-o{border-color:#fff;color:#fff}.btn-g{background:var(--grn);color:#fff}.btn-r{background:var(--red);color:#fff}.btn-k{background:var(--ink);color:#fff}
-.btn-outline-w{background:#fff;color:var(--red);border-color:#fff;}
-.btn-outline-r{background:rgba(0,0,0,0.4);color:#fff;border-color:rgba(255,255,255,0.4);backdrop-filter:blur(4px)}
+/* ---------- Etiquetas técnicas ---------- */
+.code{font-family:var(--mono);font-size:.74rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:10px}
+.code::before{content:"";width:26px;height:2px;background:var(--red)}
+section{padding:84px 0;position:relative}
+.sec-light{background:var(--bg)}
+.sec-white{background:var(--bg2)}
+.sec-dark{background:var(--blk);color:#f2f2f0;--line:#2e3034;--card:#18191b;--mute:#a3a6ab}
+.sec-grid{background-image:var(--grid);background-size:32px 32px}
+.sec-dark.sec-grid{background-image:var(--grid-d)}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;margin-bottom:40px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.sec-head h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;text-transform:uppercase;margin-top:10px}
+.sec-head .lead{max-width:58ch;color:var(--mute);margin-top:10px}
+.sec-head .idx{font-family:var(--mono);font-size:3.2rem;font-weight:600;color:transparent;-webkit-text-stroke:1px var(--line);line-height:1}
+@media(max-width:700px){.sec-head{grid-template-columns:1fr}.sec-head .idx{display:none}}
 
-.side-banner { position: fixed; top: 50%; transform: translateY(-50%); background: linear-gradient(90deg, #d22a12, #a81d0a); color: #ffffff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.1rem; padding: 12px 20px; z-index: 100; text-decoration: none; display: none; box-shadow: 0 4px 15px rgba(0,0,0,0.4); border: 1px solid #ff4d4d; letter-spacing: 0.5px; }
-.side-banner:hover { transform: translateY(-50%) scale(1.05); }
-.banner-left { left: 0; border-radius: 0 8px 8px 0; border-left: none; }
-.banner-right { right: 0; border-radius: 8px 0 0 8px; border-right: none; }
-@media (min-width: 1300px) { .side-banner { display: block; } }
+/* esquinas de plano */
+.corners{position:relative}
+.corners::before,.corners::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--red);pointer-events:none}
+.corners::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.corners::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
 
-.top{background:var(--ink);color:#fff;font-size:.85rem;text-align:center;padding:6px 10px}
-.top b{color:var(--yel)}
-nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,0.1)}
-nav .wrap{display:flex;align-items:center;gap:15px;height:70px}
-.menu-links {display:flex;gap:15px;margin-right:auto;margin-left:auto;flex-wrap:wrap;align-items:center}
-nav a.l{text-decoration:none;font-weight:600;font-size:0.95rem;color:inherit}
-nav a.l:hover{color:var(--red)}
-.tools-nav {display:flex;gap:8px;align-items:center}
-.theme-btn, .lang-btn{background:var(--bg2);border:1px solid var(--line);padding:6px 10px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.85rem;color:inherit}
-.theme-btn:hover, .lang-btn:hover{background:var(--red);color:#fff}
-@media(max-width:850px){nav .menu-links{display:none}}
+/* ---------- Botones ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;font-family:var(--cond);font-weight:700;font-size:1.05rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;}
+.btn-r,.btn-w,.btn-k,.btn-wa{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.btn:hover{transform:translateY(-2px)}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
+.btn-w{background:#fff;color:var(--blk)}.btn-w:hover{background:var(--red);color:#fff}
+.btn-k{background:var(--blk);color:#fff;border-color:var(--blk)}.btn-k:hover{background:var(--red);border-color:var(--red)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--bg)}
+.btn-wa{background:#1d9a50;color:#fff}.btn-wa:hover{background:#157a3e}
+.btn-sm{padding:9px 15px;font-size:.92rem}
 
-.hero-grid {display:grid;grid-template-columns:1fr 280px;gap:25px;align-items:center;max-width:950px;margin:0 auto;}
-.hero-center {display:flex;flex-direction:column;gap:15px;}
-.hero-white-box {background:#ffffff;color:#1a1412;padding:35px 25px;border-radius:16px;text-align:center;box-shadow:0 12px 35px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.25);}
-.hero-white-box img {max-width:320px;width:100%;height:auto;margin-bottom:18px;object-fit:contain}
-.hero-white-box h1 {font-size:clamp(1.8rem, 3.2vw, 2.6rem);font-weight:800;margin-bottom:10px;line-height:1.1;text-transform:uppercase;color:#111;}
-.hero-white-box h3 {font-family:'Barlow',sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--red);}
-.hero-desc {font-size:1.05rem;line-height:1.5;color:#f0ede6;margin:5px 0;text-align:left;font-weight:500;text-shadow:0 2px 4px rgba(0,0,0,0.6);}
-.hero-cta {display:flex;gap:12px;flex-wrap:wrap;margin-top:5px;}
-.hero-extinguisher {background:rgba(20, 18, 16, 0.55);border:2px solid rgba(255,255,255,0.18);border-radius:16px;padding:25px 20px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,0.4);backdrop-filter:blur(6px);}
-.hero-extinguisher img {max-width:180px;width:100%;height:auto;filter:drop-shadow(0 10px 15px rgba(0,0,0,0.6));object-fit:contain;}
-.ext-caption {margin-top:12px;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;}
+/* ---------- Barra superior ---------- */
+.top{background:var(--red);color:#fff;font-family:var(--mono);font-size:.74rem;letter-spacing:.5px}
+.top .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.top b{font-weight:600;background:#fff;color:var(--red);padding:0 6px}
+.top .st{display:flex;gap:18px;opacity:.95}
+.top .st span::before{content:"■ ";font-size:.6rem;vertical-align:1px}
+@media(max-width:760px){.top .st{display:none}}
 
-@media(max-width:980px){
-    .hero-grid{grid-template-columns:1fr;text-align:center;}
-    .hero-desc {text-align: center;}
-    .hero-cta {justify-content: center;}
-    .hero-extinguisher {max-width: 280px; margin: 0 auto;}
+/* ---------- Navegación ---------- */
+nav{position:sticky;top:0;z-index:40;background:var(--blk);color:#fff;border-bottom:3px solid var(--red)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+.brand .plate{background:#fff;padding:6px 10px;display:flex;align-items:center;height:48px}
+.brand .plate img{width:150px;height:34px;object-fit:cover;object-position:50% 44%;display:block}
+.brand .tag{font-family:var(--mono);font-size:.62rem;line-height:1.35;letter-spacing:1px;color:#a3a6ab;text-transform:uppercase}
+.menu-links{display:flex;gap:2px;margin-left:auto;align-items:center}
+.menu-links a{white-space:nowrap;text-decoration:none;font-family:var(--cond);font-weight:600;font-size:1rem;letter-spacing:.8px;text-transform:uppercase;padding:8px 11px;color:#d9d9d6;border-bottom:2px solid transparent}
+.menu-links a:hover{color:#fff;border-bottom-color:var(--red)}
+.menu-links a.shop{color:#fff;background:var(--red)}
+.menu-links a.shop:hover{background:var(--red-d)}
+.tools-nav{display:flex;gap:6px;align-items:center}
+.tbtn{background:transparent;border:1px solid #3a3c41;color:#fff;height:36px;min-width:38px;padding:0 9px;cursor:pointer;font-family:var(--mono);font-size:.78rem;font-weight:600}
+.tbtn:hover{border-color:var(--red);background:var(--red)}
+.burger{display:none}
+@media(max-width:1400px){.brand .tag{display:none}.menu-links a{padding:8px 8px;font-size:.95rem}}
+@media(max-width:1260px){
+  .menu-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--blk);flex-direction:column;align-items:stretch;padding:10px 22px 18px;border-bottom:3px solid var(--red);gap:0}
+  .menu-links.open{display:flex}
+  .menu-links a{padding:13px 4px;border-bottom:1px solid #26282b}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .tools-nav{margin-left:auto}
+  .brand .tag{display:none}
 }
 
-/* Stats */
-.stats{background:var(--ink);color:#fff;}
-.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;padding:25px 20px}
-.stats div{display:flex;align-items:center;gap:15px;justify-content:center}
-.stats b{font-family:'Barlow Condensed';font-size:3rem;color:var(--yel);line-height:1}
-.stats small{font-size:.9rem;color:#ccc;line-height:1.3}
+/* ---------- Hero ---------- */
+.hero{position:relative;background:var(--blk);color:#fff;overflow:hidden;padding:76px 0 0}
+.hero-photo{position:absolute;inset:0;background:url('img/hero-cuarto-bombas.jpg') center 40%/cover no-repeat;opacity:.38;filter:grayscale(.35) contrast(1.1)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--blk) 18%,rgba(14,14,15,.75) 55%,rgba(14,14,15,.55))}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background-image:var(--grid-d);background-size:32px 32px;mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.hero::after{content:"";position:absolute;right:-18%;top:-30%;width:70%;height:140%;background:radial-gradient(closest-side,rgba(215,20,30,.28),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:46px;align-items:center}
+.hero .code{color:#ff5a62}.hero .code::before{background:#ff5a62}
+.hero h1{font-size:clamp(2.8rem,6.6vw,5.6rem);font-weight:800;text-transform:uppercase;margin:18px 0 18px;line-height:.92}
+.hero h1 em{font-style:normal;color:var(--red);display:block}
+.hero .sub{font-family:var(--cond);font-size:1.35rem;letter-spacing:2px;text-transform:uppercase;color:#fff;border-left:4px solid var(--red);padding-left:14px;margin-bottom:18px}
+.hero-desc{color:#c9cacc;font-size:1.08rem;max-width:54ch;margin-bottom:28px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
 
-/* Secciones generales */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
-.svc{background:var(--bg-card, #fff);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:8px;padding:22px;display:flex;gap:16px;box-shadow:0 4px 12px rgba(0,0,0,0.03)}
-.svc .ic{width:52px;height:52px;border-radius:8px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.7rem;flex-shrink:0}
-.svc h3{font-size:1.4rem;font-weight:700;margin-bottom:4px}
-.svc p{font-size:.92rem;opacity:0.8}
+/* ficha técnica del hero */
+.spec{background:rgba(24,25,27,.85);border:1px solid #33353a;backdrop-filter:blur(4px)}
+.spec-hd{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #33353a;padding:10px 14px;font-family:var(--mono);font-size:.7rem;letter-spacing:1.2px;color:#a3a6ab;text-transform:uppercase}
+.spec-hd .live{color:#fff;display:flex;align-items:center;gap:7px}
+.spec-hd .live::before{content:"";width:8px;height:8px;background:var(--red);border-radius:50%;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.spec-img{background:#fff;display:flex;align-items:center;justify-content:center;height:270px;position:relative;border-bottom:1px solid #33353a}
+.spec-img img{height:240px;width:auto;object-fit:contain}
+.spec-img .lbl{position:absolute;font-family:var(--mono);font-size:.62rem;color:var(--blk);letter-spacing:1px;text-transform:uppercase}
+.spec-img .l1{top:12px;left:12px}.spec-img .l2{bottom:12px;right:12px;color:var(--red)}
+.spec dl{display:grid;grid-template-columns:auto 1fr;font-size:.9rem}
+.spec dt,.spec dd{padding:9px 14px;border-bottom:1px solid #2a2c30}
+.spec dt{font-family:var(--mono);font-size:.7rem;letter-spacing:1px;color:#8c8f95;text-transform:uppercase;display:flex;align-items:center}
+.spec dd{text-align:right;font-weight:600;color:#fff}
+.spec dd .cl{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;font-family:var(--cond);font-weight:800;margin-left:4px;background:#fff;color:var(--blk)}
 
-/* Productos y Portafolio */
-.prod{background:var(--bg-card, #fff);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 12px rgba(0,0,0,0.03)}
-.prod img{width:100%;height:190px;object-fit:contain;background:#f4f2ef;padding:12px}
-.prod div{padding:18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
-.prod h3{font-size:1.45rem;font-weight:700}
-.prod p{font-size:.92rem;opacity:0.8;flex-grow:1}
-.prod .btn{justify-content:center}
-.pdf{height:560px;border:3px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--bg-card, #fff);margin-top:20px}
+/* banda de indicadores */
+.gauges{position:relative;z-index:1;margin-top:64px;border-top:1px solid #2a2c30;display:grid;grid-template-columns:repeat(4,1fr)}
+.gauges>div{padding:24px 22px;border-right:1px solid #2a2c30}
+.gauges>div:last-child{border-right:0}
+.gauges b{font-family:var(--cond);font-size:2.9rem;font-weight:800;line-height:1;display:block;color:#fff}
+.gauges b small{font-size:1.2rem;color:var(--red);margin-left:3px}
+.gauges span{font-family:var(--mono);font-size:.7rem;letter-spacing:1.2px;text-transform:uppercase;color:#8c8f95}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr}.spec{max-width:480px}}
+@media(max-width:700px){.gauges{grid-template-columns:1fr 1fr}.gauges>div:nth-child(2){border-right:0}.gauges>div:nth-child(-n+2){border-bottom:1px solid #2a2c30}}
+
+/* ---------- Sectores ---------- */
+.sectors{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
+.sectors .track{display:inline-flex;gap:0;animation:slide 38s linear infinite}
+.sectors span{font-family:var(--cond);font-weight:700;font-size:1.15rem;letter-spacing:2px;text-transform:uppercase;padding:14px 26px;display:inline-flex;align-items:center;gap:26px}
+.sectors span::after{content:"";width:8px;height:8px;background:#fff;transform:rotate(45deg)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- Servicios ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.svc{padding:30px 26px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card);position:relative;transition:background .25s,color .25s}
+.svc .n{font-family:var(--mono);font-size:.72rem;letter-spacing:1.5px;color:var(--mute);display:flex;justify-content:space-between;margin-bottom:26px}
+.svc .ph{margin:-30px -26px 22px;height:170px;background:#0e0e0f center/cover no-repeat;position:relative;border-bottom:3px solid var(--red);filter:grayscale(.15)}
+.svc .ph.ic-only{display:flex;align-items:center;justify-content:center;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:22px 22px;color:var(--red);font-size:3.4rem}
+.svc .ph .n{position:absolute;left:12px;top:10px;margin:0;background:var(--blk);color:#fff;padding:3px 8px}
+.svc:hover .ph{filter:none}
+.svc .ic{width:54px;height:54px;border:2px solid var(--red);color:var(--red);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:20px;transition:all .25s}
+.svc h3{font-size:1.6rem;font-weight:700;text-transform:uppercase;margin-bottom:8px}
+.svc p{font-size:.95rem;color:var(--mute)}
+.svc:hover{background:var(--blk);color:#fff}
+.svc:hover p,.svc:hover .n{color:#b5b7bb}
+.svc:hover .ic{background:var(--red);color:#fff}
+.svc::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--red);transition:width .3s}
+.svc:hover::after{width:100%}
+@media(max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
+
+/* ---------- Proceso ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:st}
+.step{padding:0 22px 0 0;position:relative}
+.step .bar{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.step .bar b{font-family:var(--mono);font-size:.82rem;font-weight:600;background:var(--red);color:#fff;padding:5px 9px}
+.step .bar i{flex:1;height:2px;background:repeating-linear-gradient(90deg,#4a4c51 0 6px,transparent 6px 12px)}
+.step:last-child .bar i{background:var(--red)}
+.step h3{font-size:1.55rem;text-transform:uppercase;margin-bottom:8px}
+.step p{font-size:.94rem;color:var(--mute)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:34px 0}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* ---------- Catálogo / fichas ---------- */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prod{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.prod .ph{background:#fff;height:230px;display:flex;align-items:center;justify-content:center;position:relative;border-bottom:3px solid var(--red)}
+.prod .ph img{height:200px;width:auto;object-fit:contain}
+.prod .ph .ref{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:.66rem;letter-spacing:1px;background:var(--blk);color:#fff;padding:3px 7px}
+.prod .pb{padding:20px 20px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.prod h3{font-size:1.65rem;text-transform:uppercase}
+.prod p{font-size:.93rem;color:var(--mute)}
+.prod table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:auto}
+.prod td{border-top:1px solid var(--line);padding:7px 0}
+.prod td:first-child{font-family:var(--mono);font-size:.68rem;letter-spacing:1px;text-transform:uppercase;color:var(--mute)}
+.prod td:last-child{text-align:right;font-weight:600}
+.prod .btn{margin-top:6px}
+@media(max-width:980px){.prod-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.prod-grid{grid-template-columns:1fr}}
+
+.caps{margin-top:30px;border:1px solid var(--line);background:var(--card);display:grid;grid-template-columns:auto 1fr}
+.caps .lab{background:var(--blk);color:#fff;padding:18px 22px;font-family:var(--mono);font-size:.74rem;letter-spacing:1.3px;text-transform:uppercase;display:flex;align-items:center}
+.caps ul{list-style:none;display:flex;flex-wrap:wrap}
+.caps li{flex:1;min-width:84px;text-align:center;padding:14px 8px;border-left:1px solid var(--line);font-family:var(--cond);font-weight:800;font-size:1.7rem}
+.caps li small{display:block;font-family:var(--mono);font-size:.62rem;font-weight:500;color:var(--mute);letter-spacing:1px}
+@media(max-width:700px){.caps{grid-template-columns:1fr}.caps li{min-width:25%}}
+
+.brochure{margin-top:46px}
+.brochure-hd{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.brochure-hd h3{font-size:1.9rem;text-transform:uppercase}
+.pdf{height:560px;border:1px solid var(--line);background:var(--card)}
 .pdf iframe{width:100%;height:100%;border:0}
 
-/* Equipo y Acceso por Clave */
-.search{width:100%;max-width:480px;padding:13px 16px;font:inherit;border:2px solid var(--line);border-radius:6px;margin-bottom:24px;background:var(--bg);color:inherit}
-.wk{background:var(--bg-card, #fff);border:1px solid var(--line);border-radius:8px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,0.03)}
+/* ---------- Galería de obras ---------- */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.gal figure{position:relative;overflow:hidden;background:var(--blk)}
+.gal .g-a{grid-column:span 2;grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(14,14,15,.92));color:#fff;font-size:.9rem;font-weight:600;display:flex;gap:10px;align-items:center}
+.gal figcaption b{white-space:nowrap;font-family:var(--mono);font-size:.66rem;font-weight:600;background:var(--red);padding:3px 6px;letter-spacing:1px}
+@media(max-width:900px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+@media(max-width:520px){.gal{grid-template-columns:1fr}.gal .g-a{grid-column:auto;grid-row:span 2}}
+
+/* ---------- Calculadora (consola) ---------- */
+.console-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+.console-info h3{font-size:2rem;text-transform:uppercase;margin-bottom:12px}
+.console-info p{color:var(--mute);margin-bottom:14px}
+.console-info ul{list-style:none;display:grid;gap:10px}
+.console-info li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem}
+.console-info li::before{content:"→";font-family:var(--mono);color:var(--red);font-weight:600}
+.console{background:var(--steel);border:1px solid #33353a;color:#e9e9e6}
+.console-hd{display:flex;gap:7px;align-items:center;padding:11px 14px;border-bottom:1px solid #33353a;font-family:var(--mono);font-size:.7rem;color:#8c8f95;letter-spacing:1px;text-transform:uppercase}
+.console-hd i{width:10px;height:10px;background:#3a3c41;display:inline-block}
+.console-hd i:first-child{background:var(--red)}
+.console-hd span{margin-left:8px}
+.console-bd{padding:24px}
+.console label{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:1.2px;text-transform:uppercase;color:#8c8f95;margin-bottom:7px}
+.console input,.console select{width:100%;padding:12px 13px;background:var(--blk);border:1px solid #3a3c41;color:#fff;font:inherit;font-family:var(--mono);margin-bottom:18px;color-scheme:dark}
+.console input:focus,.console select:focus{border-color:var(--red);outline:none}
+.calc-result{margin-top:18px;background:var(--blk);border-left:4px solid var(--red);padding:14px 16px;font-family:var(--mono);font-size:.9rem}
+.calc-result b{color:#ff5a62}
+.calc-disclaimer{font-size:.78rem;color:#8c8f95;margin-top:12px}
+@media(max-width:900px){.console-wrap{grid-template-columns:1fr}}
+
+/* ---------- Clases de fuego ---------- */
+.tabs{display:flex;gap:0;flex-wrap:wrap;margin-bottom:0;border:1px solid var(--line);border-bottom:0;width:max-content;max-width:100%}
+.tab{width:78px;height:70px;border:0;border-right:1px solid var(--line);background:var(--card);color:var(--ink);font-family:var(--cond);font-weight:800;font-size:2.2rem;cursor:pointer;position:relative}
+.tab:last-child{border-right:0}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--c)}
+.tab[aria-pressed=true]{background:var(--c);color:#fff}
+.panel{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);padding:30px;display:grid;grid-template-columns:auto 1fr;gap:34px}
+.panel .big{font-family:var(--cond);font-weight:800;font-size:8rem;line-height:.85;color:var(--c)}
+.panel h3{font-size:2rem;text-transform:uppercase;margin-bottom:14px}
+.panel dl{display:grid;grid-template-columns:max-content 1fr;margin-bottom:16px;border-top:1px solid var(--line)}
+.panel dt,.panel dd{padding:10px 0;border-bottom:1px solid var(--line)}
+.panel dt{font-family:var(--mono);font-size:.72rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--mute);padding-right:22px;align-self:center}
+.panel dd{font-weight:600}
+.warn{background:var(--red);color:#fff;padding:8px 12px;font-weight:700;margin-bottom:14px;font-family:var(--cond);letter-spacing:1px;text-transform:uppercase;font-size:1.1rem}
+.tag{display:inline-block;padding:6px 11px;font-family:var(--mono);font-size:.74rem;letter-spacing:.5px;border:1px solid var(--ink);margin-right:10px;margin-bottom:6px}
+.tag.sp{border-color:var(--red);color:var(--red)}
+@media(max-width:640px){.panel{grid-template-columns:1fr;gap:6px}.panel .big{font-size:5rem}.tab{width:62px}}
+
+/* ---------- FAQ ---------- */
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{padding:22px 0;font-family:var(--cond);font-weight:700;font-size:1.45rem;text-transform:uppercase;cursor:pointer;display:grid;grid-template-columns:60px 1fr 40px;align-items:center;gap:10px}
+.faq-q .k{font-family:var(--mono);font-size:.78rem;color:var(--red);font-weight:600}
+.faq-q .pm{width:34px;height:34px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:1.1rem;justify-self:end}
+.faq-item.active .pm{background:var(--red);border-color:var(--red);color:#fff}
+.faq-a{padding:0 50px 24px 70px;color:var(--mute);display:none;max-width:80ch}
+.faq-item.active .faq-a{display:block}
+@media(max-width:600px){.faq-q{grid-template-columns:40px 1fr 36px;font-size:1.2rem}.faq-a{padding:0 0 22px 50px}}
+
+/* ---------- Blog ---------- */
+.blog-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.blog-card{background:var(--card);border:1px solid var(--line);padding:28px;position:relative}
+.blog-card .meta{font-family:var(--mono);font-size:.7rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--mute);margin-bottom:16px;display:flex;justify-content:space-between}
+.blog-card h3{font-size:1.7rem;text-transform:uppercase;margin-bottom:10px}
+.blog-card p{color:var(--mute);font-size:.95rem}
+@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
+
+/* ---------- Contacto ---------- */
+.ct{display:grid;grid-template-columns:1fr 1.25fr;gap:0;border:1px solid var(--line)}
+.ct .col{padding:30px;display:flex;flex-direction:column;gap:12px;background:var(--card)}
+.ct .addr{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:6px}
+.ct .addr h3{font-size:1.7rem;text-transform:uppercase}
+.ct .addr p{color:var(--mute)}
+.hours{display:grid;grid-template-columns:auto 1fr;font-size:.9rem;margin-bottom:8px}
+.hours dt,.hours dd{padding:8px 0;border-bottom:1px dashed var(--line)}
+.hours dt{font-family:var(--mono);font-size:.7rem;letter-spacing:1px;text-transform:uppercase;color:var(--mute);padding-right:18px}
+.hours dd{font-weight:600;text-align:right}
+.ct .btn{justify-content:flex-start}
+.ig{background:var(--blk);color:#fff}.ig:hover{background:var(--red)}
+.map{min-height:420px;border-left:1px solid var(--line);filter:grayscale(.85) contrast(1.05)}
+.map:hover{filter:none}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media(max-width:860px){.ct{grid-template-columns:1fr}.map{border-left:0;border-top:1px solid var(--line)}}
+
+/* ---------- Personal (acceso restringido) ---------- */
+.auth-box{background:var(--card);border:1px solid var(--line);max-width:460px;margin:0 auto}
+.auth-hd{background:var(--blk);color:#fff;padding:12px 16px;font-family:var(--mono);font-size:.72rem;letter-spacing:1.4px;text-transform:uppercase;display:flex;justify-content:space-between}
+.auth-hd b{color:#ff5a62;font-weight:600}
+.auth-bd{padding:26px}
+.auth-bd label{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.auth-bd input{width:100%;padding:12px;border:1px solid var(--line);margin-bottom:14px;background:var(--bg);color:inherit;font:inherit;font-family:var(--mono);text-align:center;letter-spacing:3px}
+.auth-bd .btn{width:100%}
+.auth-error{color:var(--red);font-size:.88rem;margin-top:12px;font-weight:600;text-align:center}
+.search{width:100%;max-width:480px;padding:13px 16px;font:inherit;border:1px solid var(--line);margin-bottom:10px;background:var(--card);color:inherit}
+.lvl-section{margin-top:34px}
+.lvl-title{font-family:var(--cond);font-size:1.6rem;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.lvl-title::before{content:"";width:12px;height:12px;background:var(--red)}
+.lvl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.wk{background:var(--card);border:1px solid var(--line);padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
 .wh{display:flex;gap:14px;align-items:center;margin-bottom:10px}
-.wh img{width:72px;height:72px;border-radius:50%;border:3px solid var(--red);object-fit:cover;background:#eee}
-.wk h3{font-size:1.25rem;font-weight:700;text-transform:uppercase}
-.role{color:var(--red);font-weight:600;font-size:.9rem}
+.wh img{width:70px;height:70px;border:2px solid var(--red);object-fit:cover;background:#eee}
+.wk h3{font-size:1.3rem;text-transform:uppercase}
+.role{color:var(--red);font-weight:600;font-size:.86rem;font-family:var(--mono)}
 .wk p{font-size:.9rem}
-.legal-notice-team {font-size: 0.75rem; opacity: 0.7; border-top: 1px dashed var(--line); margin-top: 8px; padding-top: 4px;}
-.bd{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:4px;font-size:.75rem;font-weight:600}
-.ok{background:#e6f4ec;color:var(--grn)}.no{background:#fde8e8;color:#b3261e}.ar{background:var(--bg2)}
-.wk a{display:block;text-align:center;padding:9px;border-radius:5px;font-size:.85rem;font-weight:600;text-decoration:none;color:#fff;background:var(--ink)}
-.wk a.rc{background:var(--grn);margin-top:-2px}
+.legal-notice-team{font-family:var(--mono);font-size:.66rem;color:var(--mute);border-top:1px dashed var(--line);margin-top:8px;padding-top:6px;letter-spacing:.5px}
+.bd{display:inline-block;margin-top:6px;padding:3px 8px;font-size:.72rem;font-weight:600;font-family:var(--mono)}
+.ok{background:#e6f4ec;color:#1b7a44}.no{background:#fde8e8;color:#b3261e}.ar{border:1px solid var(--line)}
+.wk a{display:block;text-align:center;padding:9px;font-size:.85rem;font-weight:600;text-decoration:none;color:#fff;background:var(--blk)}
+.wk a.rc{background:#1d9a50}
 .wk a:hover{background:var(--red)}
 
-.auth-box {background: var(--bg-card, #fff); border: 1px solid var(--line); border-radius: 8px; padding: 30px; max-width: 450px; margin: 0 auto; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.03);}
-.auth-box input {width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 15px; background: var(--bg); color: inherit; font: inherit; text-align: center;}
-.auth-error {color: var(--red); font-size: 0.9rem; margin-top: 10px; font-weight: 600;}
+/* ---------- CTA final ---------- */
+.cta-band{background:var(--red);color:#fff;padding:54px 0;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:32px 32px}
+.cta-band .wrap{position:relative;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(2rem,4.5vw,3.2rem);text-transform:uppercase;font-weight:800;max-width:20ch}
+.cta-band .btns{display:flex;gap:12px;flex-wrap:wrap}
 
-/* Calculadora de Recarga */
-.calc-box {background:var(--bg-card, #fff);border:1px solid var(--line);border-radius:8px;padding:30px;max-width:600px;margin:0 auto;box-shadow:0 6px 20px rgba(0,0,0,0.05)}
-.calc-box label {display:block;font-weight:600;margin-bottom:8px}
-.calc-box input, .calc-box select {width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;margin-bottom:16px;background:var(--bg);color:inherit;font:inherit}
-.calc-result {background:var(--bg2);padding:15px;border-radius:6px;font-weight:600;text-align:center;margin-top:15px}
-.calc-disclaimer {font-size: 0.8rem; opacity: 0.75; margin-top: 10px; text-align: center;}
+/* ---------- Footer ---------- */
+footer{background:var(--blk);color:#a3a6ab;font-size:.9rem}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;padding:54px 22px 40px}
+.ft .plate{background:#fff;display:inline-block;padding:8px 12px;margin-bottom:16px}
+.ft .plate img{width:190px;height:42px;object-fit:cover;object-position:50% 44%;display:block}
+.ft h4{font-family:var(--mono);font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:#fff;margin-bottom:14px}
+.ft ul{list-style:none;display:grid;gap:8px}
+.ft a{text-decoration:none}.ft a:hover{color:#fff}
+.ft-bottom{border-top:1px solid #26282b;padding:18px 22px;max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;letter-spacing:.5px}
+@media(max-width:800px){.ft{grid-template-columns:1fr}}
 
-/* Tabs Clases de Fuego */
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
-.tab{width:68px;height:68px;border-radius:10px;border:3px solid var(--c);background:var(--bg-card, #fff);color:var(--c);font-family:'Barlow Condensed';font-weight:800;font-size:2.2rem;cursor:pointer}
-.tab[aria-pressed=true]{background:var(--c);color:#fff;transform:translateY(-4px)}
-.panel{background:var(--bg-card, #fff);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:8px;padding:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;box-shadow:0 6px 20px rgba(0,0,0,0.05)}
-.panel .big{font-family:'Barlow Condensed';font-weight:800;font-size:7rem;line-height:.9;color:var(--c)}
-.panel h3{font-size:1.8rem;font-weight:700;margin-bottom:10px}
-.panel dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:.98rem;margin-bottom:14px}
-.panel dt{font-weight:600}
-.warn{display:none;background:#ffebe8;border-left:5px solid var(--red);padding:8px 12px;font-weight:600;margin-bottom:14px}
-.tag{display:inline-block;padding:4px 10px;border-radius:4px;font-size:.85rem;font-weight:600;background:#e6f4ec;color:var(--grn);margin-right:10px}
-.tag.sp{background:#fff3cf;color:#7a5b00}
-@media(max-width:640px){.panel{grid-template-columns:1fr;gap:6px}.panel .big{font-size:4.5rem}}
+/* ---------- Flotantes ---------- */
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;background:#1d9a50;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.8rem;box-shadow:0 6px 18px rgba(0,0,0,.35);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
+.floating-cart-btn{position:fixed;right:84px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:0 20px;height:58px;font-family:var(--cond);font-weight:700;font-size:1.1rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:background .2s}
+.floating-cart-btn:hover{background:var(--red-d)}
+@media(max-width:620px){.floating-cart-btn{padding:0;width:58px;justify-content:center;font-size:1.5rem}.floating-cart-btn span{display:none}}
+.side-banner{position:fixed;top:50%;left:0;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;background:var(--red);color:#fff;font-family:var(--cond);font-weight:700;font-size:1rem;letter-spacing:2px;padding:18px 10px;z-index:35;text-decoration:none;display:none;border-left:4px solid #fff}
+.side-banner:hover{background:var(--red-d)}
+@media(min-width:1320px){.side-banner{display:block}}
 
-/* FAQ Accordion */
-.faq-list {max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
-.faq-item {background:var(--bg-card, #fff);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.faq-q {padding:18px;font-weight:700;font-size:1.1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
-.faq-a {padding:0 18px 18px 18px;font-size:0.95rem;opacity:0.85;display:none}
-.faq-item.active .faq-a {display:block}
+/* ---------- Cookies LOPDP ---------- */
+#cookie-banner{position:fixed;bottom:0;left:0;width:100%;background:var(--steel);color:#fff;padding:14px 22px;z-index:1000;display:flex;justify-content:space-between;align-items:center;gap:15px;border-top:3px solid var(--red);font-size:.88rem}
+#cookie-banner button{background:var(--red);color:#fff;border:none;padding:9px 18px;font-family:var(--cond);font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer;flex-shrink:0}
+#cookie-banner button:hover{background:var(--red-d)}
+@media(max-width:620px){#cookie-banner{flex-direction:column;align-items:stretch;text-align:left}}
 
-/* Blog & Horarios */
-.blog-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.blog-card {background:var(--bg-card, #fff);border:1px solid var(--line);border-radius:8px;padding:22px}
-.blog-card h3 {font-size:1.3rem;font-weight:700;margin-bottom:8px;color:var(--red)}
-.blog-card p {font-size:0.92rem;opacity:0.85;margin-bottom:12px}
-.hours-box {background:var(--bg-card, #fff);border:1px solid var(--line);border-left:6px solid var(--grn);border-radius:8px;padding:22px;margin-bottom:20px}
+/* aparición al hacer scroll */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
 
-/* Banner de Cookies LOPDP */
-#cookie-banner { position: fixed; bottom: 0; left: 0; width: 100%; background: var(--ink); color: #fff; padding: 15px 20px; z-index: 1000; display: flex; justify-content: space-between; align-items: center; gap: 15px; box-shadow: 0 -4px 15px rgba(0,0,0,0.3); font-size: 0.9rem; }
-#cookie-banner button { background: var(--grn); color: #fff; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; flex-shrink: 0; }
-#cookie-banner button:hover { background: #146c38; }
-
-/* Contacto y Mapa */
-.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:28px}
-.ct .col{display:flex;flex-direction:column;gap:12px}
-.ct .btn{justify-content:center}
-.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);color:#fff}
-.map{border:3px solid var(--line);border-radius:8px;overflow:hidden;min-height:300px}
-.map iframe{width:100%;height:100%;min-height:300px;border:0}
-@media(max-width:760px){.ct{grid-template-columns:1fr}}
-
-footer{background:var(--ink);color:#bbb;text-align:center;padding:26px 20px;font-size:.88rem}
-.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--grn);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.9rem;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-
-/* Botón flotante de Tienda junto a WhatsApp */
-.floating-cart-btn { position: fixed; right: 85px; bottom: 18px; z-index: 30; display: flex; align-items: center; gap: 8px; background: var(--red); color: #fff; padding: 12px 20px; border-radius: 50px; font-weight: 700; font-size: 1rem; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,0.35); transition: transform .2s ease, background .2s ease; }
-.floating-cart-btn:hover { transform: translateY(-2px); background: var(--red-d); }
-
-.lvl-section { margin-top: 32px; width: 100%; }
-.lvl-title { font-family: 'Barlow Condensed'; font-size: 1.8rem; color: var(--red); border-bottom: 2px solid var(--line); padding-bottom: 8px; margin-bottom: 16px; text-transform: uppercase; }
-.lvl-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(290px,1fr)); gap: 18px; margin-bottom: 20px; }
-
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body data-theme="light">
 
 <svg style="display:none">
-  <symbol id="ext" viewBox="0 0 24 24"><path d="M6 2h12v4H6zM4 8h16v2H4zM8 12h8v8H8z"/></symbol>
-  <symbol id="wr" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
-  <symbol id="pipe" viewBox="0 0 24 24"><path d="M2 12h20M6 6v12M18 6v12M2 6h4M18 6h4M2 18h4M18 18h4"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M9 2h6M12 2v3M8 5h7l2 2M9 8h6a1 1 0 0 1 1 1v12H8V9a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="wr" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="pipe" viewBox="0 0 24 24"><path d="M2 9h8v6H2M10 12h4M14 6h4v12h-4zM18 12h4M6 9V5M4 5h4"/></symbol>
+  <symbol id="spr" viewBox="0 0 24 24"><path d="M12 2v6M9 4h6M8 8h8l-2 4h-4zM12 12v2M6 18l-2 3M12 17v4M18 18l2 3M8 16l-2 1M16 16l2 1"/></symbol>
   <symbol id="bell" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></symbol>
   <symbol id="exit" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></symbol>
   <symbol id="users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="clip" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM6 5H5v16h14V5h-1M9 12l2 2 4-4M9 17h6"/></symbol>
+  <symbol id="truck" viewBox="0 0 24 24"><path d="M1 4h13v12H1zM14 9h4l4 4v3h-8M5.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
   <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
   <symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
   <symbol id="dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
   <symbol id="cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h0"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 
 <div id="cookie-banner">
-  <span>En cumplimiento de la <b>Ley Orgánica de Protección de Datos Personales (LOPDP) de Ecuador</b>, informamos que utilizamos datos y cookies técnicas para mejorar la experiencia de usuario y seguridad.</span>
-  <button onclick="acceptCookies()">Aceptar y Cerrar</button>
+  <span data-es="En cumplimiento de la <b>Ley Orgánica de Protección de Datos Personales (LOPDP) de Ecuador</b>, informamos que utilizamos datos y cookies técnicas para mejorar la experiencia de usuario y seguridad." data-en="In compliance with Ecuador's <b>Personal Data Protection Law (LOPDP)</b>, we use technical data and cookies to improve user experience and security.">En cumplimiento de la <b>Ley Orgánica de Protección de Datos Personales (LOPDP) de Ecuador</b>, informamos que utilizamos datos y cookies técnicas para mejorar la experiencia de usuario y seguridad.</span>
+  <button onclick="acceptCookies()" data-es="Aceptar y cerrar" data-en="Accept and close">Aceptar y cerrar</button>
 </div>
 
-<a href="https://wa.me/593988257080?text=Hola,%20deseo%20cotizar%20una%20capacitación" target="_blank" rel="noopener" class="side-banner banner-left" data-es="🔥 CAPACITACIONES" data-en="🔥 TRAINING">🔥 CAPACITACIONES</a>
-<a href="https://wa.me/593988257080?text=Hola,%20deseo%20cotizar%20una%20capacitación" target="_blank" rel="noopener" class="side-banner banner-right" data-es="🔥 CAPACITACIONES" data-en="🔥 TRAINING">🔥 CAPACITACIONES</a>
+<a href="https://wa.me/593988257080?text=Hola,%20deseo%20cotizar%20una%20capacitación" target="_blank" rel="noopener" class="side-banner" data-es="CAPACITACIONES" data-en="TRAINING">CAPACITACIONES</a>
 
-<div class="top"><span data-es="Emergencia en curso: llama al" data-en="Emergency in progress: call">Emergencia en curso: llama al</span> <b>911</b>. <span data-es="Para asesoría y cotizaciones, escríbenos por WhatsApp." data-en="For advice and quotes, write us via WhatsApp.">Para asesoría y cotizaciones, escríbenos por WhatsApp.</span></div>
+<div class="top"><div class="wrap">
+  <div><span data-es="EMERGENCIA EN CURSO → LLAMA AL" data-en="EMERGENCY IN PROGRESS → CALL">EMERGENCIA EN CURSO → LLAMA AL</span> <b>911</b> <span data-es="· Asesoría y cotizaciones por WhatsApp" data-en="· Advice and quotes via WhatsApp">· Asesoría y cotizaciones por WhatsApp</span></div>
+  <div class="st"><span data-es="Lun–Sáb 08:00–18:00" data-en="Mon–Sat 08:00–18:00">Lun–Sáb 08:00–18:00</span><span data-es="Servicio a domicilio" data-en="On-site service">Servicio a domicilio</span><span>Santo Domingo · EC</span></div>
+</div></div>
 
 <nav><div class="wrap">
-  <div class="menu-links">
-    <a class="l" href="#equipo" data-es="Trabajadores" data-en="Team">Trabajadores</a>
-    <a class="l" href="tienda.html" style="color:var(--red);font-weight:700;" data-es="🛒 COTIZACIÓN DE PRODUCTOS" data-en="🛒 PRODUCT QUOTES">🛒 COTIZACIÓN DE PRODUCTOS</a>
-    <a class="l" href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
-    <a class="l" href="#ubicacion" data-es="Dónde ubicarnos" data-en="Location">Dónde ubicarnos</a>
-    <a class="l" href="#catalogo" data-es="Recargas y Suministros" data-en="Recharges & Supplies">Recargas y Suministros</a>
-    <a class="l" href="#calculadora" data-es="Recarga" data-en="Calculator">Recarga</a>
-    <a class="l" href="#fuego" data-es="Tipos de fuego" data-en="Fire Types">Tipos de fuego</a>
-    <a class="l" href="#faq" data-es="FAQ" data-en="FAQ">Preguntas Frecuentes</a>
-    <a class="l" href="#blog" data-es="Consejos" data-en="Blog">Consejos</a>
+  <a class="brand" href="#inicio" aria-label="ATESEG inicio">
+    <span class="plate"><img src="logo-ateseg.jpg" alt="ATESEG" onerror="this.onerror=null;this.parentElement.style.display='none'"></span>
+    <span class="tag">Sistemas de seguridad<br>contra incendios</span>
+  </a>
+  <div class="menu-links" id="menuLinks">
+    <a href="#equipo" data-es="Personal" data-en="Staff">Personal</a>
+    <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
+    <a href="#obras" data-es="Obras" data-en="Projects">Obras</a>
+    <a href="#catalogo" data-es="Equipos" data-en="Equipment">Equipos</a>
+    <a href="#fuego" data-es="Tipos de fuego" data-en="Fire types">Tipos de fuego</a>
+    <a href="#ubicacion" data-es="Contacto" data-en="Contact">Contacto</a>
+    <a class="shop" href="tienda.html" data-es="Cotizar productos" data-en="Product quotes">Cotizar productos</a>
   </div>
   <div class="tools-nav">
-    <button class="theme-btn" onclick="toggleTheme()" title="Cambiar Modo Oscuro/Claro">🌙</button>
-    <button class="lang-btn" onclick="toggleLang()" id="langBtn">EN</button>
-    <a class="btn btn-r" href="tienda.html" style="font-weight:700;"><svg class="i"><use href="#cart"/></svg><span data-es="Tienda" data-en="Store">Tienda</span></a>
-    <a class="btn btn-g" href="https://wa.me/593980677550" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp</a>
+    <button class="tbtn theme-btn" onclick="toggleTheme()" title="Modo oscuro / claro" aria-label="Cambiar modo oscuro o claro">◐</button>
+    <button class="tbtn" onclick="toggleLang()" id="langBtn" aria-label="Cambiar idioma">EN</button>
+    <button class="tbtn burger" onclick="toggleMenu()" aria-label="Abrir menú" aria-controls="menuLinks"><svg class="i"><use href="#menu"/></svg></button>
   </div>
 </div></nav>
 
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-center">
-      <div class="hero-white-box">
-        <img src="logo-ateseg.jpg" alt="ATESEG Logo" onerror="this.onerror=null;this.style.display='none'">
-        <h1 data-es="SISTEMA DE SEGURIDAD CONTRA INCENDIOS" data-en="FIRE SAFETY SYSTEMS">SISTEMA DE SEGURIDAD CONTRA INCENDIOS</h1>
-        <h3 data-es="TU SEGURIDAD ES NUESTRA PRIORIDAD" data-en="YOUR SAFETY IS OUR PRIORITY">TU SEGURIDAD ES NUESTRA PRIORIDAD</h3>
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="inicio">
+  <div class="hero-photo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="code" data-es="ATESEG · Santo Domingo de los Tsáchilas" data-en="ATESEG · Santo Domingo de los Tsáchilas">ATESEG · Santo Domingo de los Tsáchilas</span>
+        <h1 data-es="Sistemas de seguridad <em>contra incendios</em>" data-en="Fire protection <em>systems</em>">Sistemas de seguridad <em>contra incendios</em></h1>
+        <p class="sub" data-es="Tu seguridad es nuestra prioridad" data-en="Your safety is our priority">Tu seguridad es nuestra prioridad</p>
+        <p class="hero-desc" data-es="Venta y recarga de extintores, redes hidráulicas, rociadores, detección, alarmas y capacitación para comercios, empresas e industrias de Santo Domingo." data-en="Extinguisher sales and recharge, hydraulic networks, sprinklers, detection, alarms and training for shops, companies and industries in Santo Domingo.">Venta y recarga de extintores, redes hidráulicas, rociadores, detección, alarmas y capacitación para comercios, empresas e industrias de Santo Domingo.</p>
+        <div class="hero-cta">
+          <a class="btn btn-r" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20la%20instalación" target="_blank" rel="noopener"><svg class="i"><use href="#wr"/></svg><span data-es="Cotizar instalación" data-en="Quote installation">Cotizar instalación</span></a>
+          <a class="btn btn-w" href="#equipo"><svg class="i"><use href="#users"/></svg><span data-es="Verificar personal" data-en="Verify staff">Verificar personal</span></a>
+          <a class="btn btn-ghost" href="brochure.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#dl"/></svg><span data-es="Descargar brochure" data-en="Download brochure">Descargar brochure</span></a>
+        </div>
       </div>
-      <p class="hero-desc" data-es="Venta y recarga de extintores, instalación de sistemas y capacitación para casas, negocios e industrias de Santo Domingo." data-en="Sale and recharge of extinguishers, system installations and training for homes, businesses and industries in Santo Domingo.">Venta y recarga de extintores, instalación de sistemas y capacitación para casas, negocios e industrias de Santo Domingo.</p>
-      <div class="hero-cta">
-        <a class="btn btn-outline-w" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20la%20instalación" target="_blank" rel="noopener"><svg class="i"><use href="#wr"/></svg><span data-es="Cotizar instalación" data-en="Quote Installation">Cotizar instalación</span></a>
-        <a class="btn btn-outline-r" href="brochure.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#dl"/></svg><span data-es="Descargar brochure" data-en="Download Brochure">Descargar brochure</span></a>
-      </div>
+
+      <aside class="spec corners" aria-label="Ficha técnica">
+        <div class="spec-hd"><span data-es="Ficha técnica · EXT-PQS" data-en="Data sheet · EXT-PQS">Ficha técnica · EXT-PQS</span><span class="live">REV. 2026</span></div>
+        <div class="spec-img">
+          <span class="lbl l1">REF. PQS-ABC</span>
+          <img src="extintor-pqs.jpg" alt="Extintor PQS ATESEG" onerror="this.onerror=null;this.src='logo-ateseg.jpg'">
+          <span class="lbl l2" data-es="Equipos certificados" data-en="Certified equipment">Equipos certificados</span>
+        </div>
+        <dl>
+          <dt data-es="Agente" data-en="Agent">Agente</dt><dd data-es="Polvo químico seco" data-en="Dry chemical powder">Polvo químico seco</dd>
+          <dt data-es="Clases" data-en="Classes">Clases</dt><dd><span class="cl">A</span><span class="cl">B</span><span class="cl">C</span></dd>
+          <dt data-es="Capacidades" data-en="Sizes">Capacidades</dt><dd>2 — 150 lb</dd>
+          <dt data-es="Recarga" data-en="Recharge">Recarga</dt><dd data-es="Anual / tras cada uso" data-en="Yearly / after each use">Anual / tras cada uso</dd>
+        </dl>
+      </aside>
     </div>
-    <div class="hero-extinguisher">
-      <img src="extintor-pqs.jpg" alt="Extintor ATESEG" onerror="this.onerror=null;this.src='logo-ateseg.jpg'">
-      <div class="ext-caption" data-es="Equipos Certificados" data-en="Certified Equipment">Equipos Certificados</div>
+  </div>
+
+  <div class="wrap">
+    <div class="gauges">
+      <div><b>12</b><span data-es="Colaboradores en el equipo" data-en="Team members">Colaboradores en el equipo</span></div>
+      <div><b>24<small>/7</small></b><span data-es="Compromiso con tu seguridad" data-en="Commitment to your safety">Compromiso con tu seguridad</span></div>
+      <div><b>5</b><span data-es="Clases de fuego cubiertas" data-en="Fire classes covered">Clases de fuego cubiertas</span></div>
+      <div><b>7</b><span data-es="Capacidades de extintor" data-en="Extinguisher sizes">Capacidades de extintor</span></div>
     </div>
   </div>
 </header>
 
-<div class="stats"><div class="wrap">
-  <div><b>12</b><small><span data-es="colaboradores" data-en="team members">colaboradores</span><br><span data-es="en el equipo" data-en="in the team">en el equipo</span></small></div>
-  <div><b>24/7</b><small><span data-es="compromiso" data-en="commitment">compromiso</span><br><span data-es="con tu seguridad" data-en="with your safety">con tu seguridad</span></small></div>
-  <div><b>5</b><small><span data-es="clases de fuego" data-en="fire classes">clases de fuego</span><br><span data-es="cubiertas" data-en="covered">cubiertas</span></small></div>
-</div></div>
-<div class="hz"></div>
+<!-- ===================== PERSONAL ===================== -->
+<section id="equipo" class="sec-white"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="01 // Acceso restringido" data-en="01 // Restricted access">01 // Acceso restringido</span>
+      <h2 data-es="Lista de trabajadores" data-en="Staff list">Lista de trabajadores</h2>
+      <p class="lead" data-es="Verificación del personal de ATESEG que visita su empresa. Ingrese la clave de seguridad para ver el personal activo." data-en="Verify the ATESEG staff visiting your company. Enter the security password to view active staff.">Verificación del personal de ATESEG que visita su empresa. Ingrese la clave de seguridad para ver el personal activo.</p>
+    </div>
+    <div class="idx">01</div>
+  </div>
 
-<section id="equipo"><div class="wrap">
-  <h2 data-es="Lista de Trabajadores" data-en="Our Team">Lista de Trabajadores</h2>
-  <p class="lead" data-es="Ingrese la clave de seguridad para visualizar el personal activo." data-en="Enter the security password to view active staff.">Ingrese la clave de seguridad para visualizar el personal activo.</p>
-  
-  <div id="authContainer" class="auth-box">
-    <label for="passwordInput" style="font-weight:600;margin-bottom:10px;display:block">Clave de Acceso:</label>
-    <input type="password" id="passwordInput" placeholder="Ingrese la clave" autocomplete="current-password">
-    <button class="btn btn-r" style="width:100%" onclick="verificarClave()">Ingresar</button>
-    <div id="authError" class="auth-error" style="display:none;">Clave incorrecta. Intente nuevamente.</div>
+  <div id="authContainer" class="auth-box corners">
+    <div class="auth-hd"><span data-es="Verificación de personal" data-en="Staff verification">Verificación de personal</span><b>LOPDP</b></div>
+    <div class="auth-bd">
+      <label for="passwordInput" data-es="Clave de acceso" data-en="Access password">Clave de acceso</label>
+      <input type="password" id="passwordInput" placeholder="••••••••" autocomplete="current-password">
+      <button class="btn btn-k" onclick="verificarClave()"><span data-es="Ingresar" data-en="Enter">Ingresar</span></button>
+      <div id="authError" class="auth-error" style="display:none;" data-es="Clave incorrecta. Intente nuevamente." data-en="Wrong password. Try again.">Clave incorrecta. Intente nuevamente.</div>
+    </div>
   </div>
 
   <div id="workersSection" style="display:none;">
@@ -311,125 +510,304 @@ footer{background:var(--ink);color:#bbb;text-align:center;padding:26px 20px;font
   </div>
 </div></section>
 
-<section id="servicios" class="alt"><div class="wrap">
-  <h2 data-es="Servicios" data-en="Services">Servicios</h2>
-  <p class="lead" data-es="Todo lo que tu local necesita para prevenir, detectar y controlar un incendio." data-en="Everything your premises need to prevent, detect, and control a fire.">Todo lo que tu local necesita para prevenir, detectar y controlar un incendio.</p>
-  <div class="grid">
-    <div class="svc"><div class="ic"><svg class="i"><use href="#ext"/></svg></div><div><h3 data-es="Venta de extintores" data-en="Extinguisher Sales">Venta de extintores</h3><p data-es="PQS, CO2 y Foam disponibles en tienda física." data-en="PQS, CO2 and Foam available in physical store.">PQS, CO2 y Foam disponibles en tienda física.</p></div></div>
-    <div class="svc"><div class="ic"><svg class="i"><use href="#wr"/></svg></div><div><h3 data-es="Recarga y mantenimiento" data-en="Recharge & Maintenance">Recarga y mantenimiento</h3><p data-es="Recargamos y revisamos tus equipos para que funcionen el día que los necesites." data-en="We recharge and check your equipment so they work when you need them.">Recargamos y revisamos tus equipos para que funcionen el día que los necesites.</p></div></div>
-    <div class="svc"><div class="ic"><svg class="i"><use href="#pipe"/></svg></div><div><h3 data-es="Sistemas contra incendios" data-en="Fire Systems">Sistemas contra incendios</h3><p data-es="Instalación de redes y equipos fijos para tu local o industria." data-en="Installation of networks and fixed equipment for your business or industry.">Instalación de redes y equipos fijos para tu local o industria.</p></div></div>
-    <div class="svc"><div class="ic"><svg class="i"><use href="#bell"/></svg></div><div><h3 data-es="Detección y alarmas" data-en="Detection & Alarms">Detección y alarmas</h3><p data-es="Detectores de humo y alarmas que avisan a tiempo." data-en="Smoke detectors and alarms that warn on time.">Detectores de humo y alarmas que avisan a tiempo.</p></div></div>
-    <div class="svc"><div class="ic"><svg class="i"><use href="#exit"/></svg></div><div><h3 data-es="Señalética y evacuación" data-en="Signage & Evacuation">Señalética y evacuación</h3><p data-es="Rutas de salida y letreros de seguridad bien ubicados." data-en="Exit routes and well-located security signs.">Rutas de salida y letreros de seguridad bien ubicados.</p></div></div>
-    <div class="svc"><div class="ic"><svg class="i"><use href="#users"/></svg></div><div><h3 data-es="Capacitación" data-en="Training">Capacitación</h3><p data-es="Entrenamos a tu personal para usar un extintor y evacuar." data-en="We train your personnel to use an extinguisher and evacuate.">Entrenamos a tu personal para usar un extintor y evacuar.</p></div></div>
-  </div>
-</div></section>
+<div class="sectors" aria-label="Sectores atendidos"><div class="track">
+  <span data-es="Gasolineras" data-en="Gas stations">Gasolineras</span><span data-es="Industrias" data-en="Industries">Industrias</span><span data-es="Galponeras" data-en="Poultry farms">Galponeras</span><span data-es="Tabacaleras" data-en="Tobacco plants">Tabacaleras</span><span data-es="Faenadoras" data-en="Meat processing">Faenadoras</span><span data-es="Comercios" data-en="Shops">Comercios</span><span data-es="Bodegas" data-en="Warehouses">Bodegas</span><span data-es="Oficinas" data-en="Offices">Oficinas</span>
+  <span data-es="Gasolineras" data-en="Gas stations">Gasolineras</span><span data-es="Industrias" data-en="Industries">Industrias</span><span data-es="Galponeras" data-en="Poultry farms">Galponeras</span><span data-es="Tabacaleras" data-en="Tobacco plants">Tabacaleras</span><span data-es="Faenadoras" data-en="Meat processing">Faenadoras</span><span data-es="Comercios" data-en="Shops">Comercios</span><span data-es="Bodegas" data-en="Warehouses">Bodegas</span><span data-es="Oficinas" data-en="Offices">Oficinas</span>
+</div></div>
 
-<section id="ubicacion"><div class="wrap">
-  <h2 data-es="Dónde Ubicarnos" data-en="Where to find us">Dónde Ubicarnos</h2>
-  <p class="lead" data-es="Atención permanente en Santo Domingo, Ecuador." data-en="Permanent service in Santo Domingo, Ecuador.">Av. Tsáchila y Río Zamora, Santo Domingo, Ecuador.</p>
-  
-  <div class="hours-box">
-    <h3 style="font-family:'Barlow Condensed';font-size:1.4rem;color:var(--grn);margin-bottom:6px" data-es="⏰ Horarios de Atención y Servicio a Domicilio" data-en="⏰ Business Hours & Delivery Service">⏰ Horarios de Atención y Servicio a Domicilio</h3>
-    <p data-es="Lunes a Sábado: 08:00 AM - 06:00 PM. ¡Contamos con <b>servicio a domicilio</b> para retiro, recarga y entrega de extintores directamente en tu empresa o local!" data-en="Monday to Saturday: 08:00 AM - 06:00 PM. We have <b>home delivery service</b> for pickup, recharge and delivery!">Lunes a Sábado: 08:00 AM - 06:00 PM. ¡Contamos con <b>servicio a domicilio</b> para retiro, recarga y entrega de extintores directamente en tu empresa o local!</p>
-  </div>
-
-  <div class="ct">
-    <div class="col">
-      <a class="btn btn-g" href="https://wa.me/593988257080" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp 0988257080</a>
-      <a class="btn btn-g" href="https://wa.me/593980677550" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp 0980677550</a>
-      <a class="btn btn-r" href="tel:0988257080"><svg class="i"><use href="#ph"/></svg><span data-es="Llamar ahora" data-en="Call now">Llamar ahora</span></a>
-      <a class="btn ig" href="https://www.instagram.com/atesegsd/" target="_blank" rel="noopener">Instagram @atesegsd</a>
-      <a class="btn btn-k" href="https://sites.google.com/view/ateseg/contactanos" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span data-es="Abrir en Google Maps" data-en="Open in Google Maps">Abrir en Google Maps</span></a>
+<!-- ===================== SERVICIOS ===================== -->
+<section id="servicios" class="sec-light sec-grid"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="02 // Servicios" data-en="02 // Services">02 // Servicios</span>
+      <h2 data-es="Protección integral" data-en="Complete protection">Protección integral</h2>
+      <p class="lead" data-es="Todo lo que tu local o planta necesita para prevenir, detectar y controlar un incendio." data-en="Everything your premises or plant need to prevent, detect and control a fire.">Todo lo que tu local o planta necesita para prevenir, detectar y controlar un incendio.</p>
     </div>
-    <div class="map"><iframe title="Mapa" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.791535284305!2d-79.1712!3d-0.2522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTUnMDguMCJTIDc5wrAxMCcxNi4zIlc!5e0!3m2!1ses!2sec!4v1620000000000!5m2!1ses!2sec"></iframe></div>
+    <div class="idx">02</div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-extintor-pared.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-01</span></div></div><h3 data-es="Venta de extintores" data-en="Extinguisher sales">Venta de extintores</h3><p data-es="PQS, CO2 y Foam de 2 a 150 libras, disponibles en tienda física." data-en="PQS, CO2 and Foam from 2 to 150 lb, available in our store.">PQS, CO2 y Foam de 2 a 150 libras, disponibles en tienda física.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-extintor-co2.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-02</span></div></div><h3 data-es="Recarga y mantenimiento" data-en="Recharge & maintenance">Recarga y mantenimiento</h3><p data-es="Recargamos y revisamos tus equipos para que funcionen el día que los necesites. Taller móvil a domicilio." data-en="We recharge and check your equipment so it works when you need it. Mobile workshop on site.">Recargamos y revisamos tus equipos para que funcionen el día que los necesites. Taller móvil a domicilio.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-red-tuberias.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-03</span></div></div><h3 data-es="Redes hidráulicas" data-en="Hydraulic networks">Redes hidráulicas</h3><p data-es="Instalación de redes contra incendios, tubería seca y húmeda, gabinetes y equipos de bombeo." data-en="Fire network installation, dry and wet pipes, cabinets and pumping equipment.">Instalación de redes contra incendios, tubería seca y húmeda, gabinetes y equipos de bombeo.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-rociadores-supermercado.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-04</span></div></div><h3 data-es="Rociadores automáticos" data-en="Automatic sprinklers">Rociadores automáticos</h3><p data-es="Sistemas de sprinklers para bodegas, naves industriales y locales comerciales." data-en="Sprinkler systems for warehouses, industrial plants and shops.">Sistemas de sprinklers para bodegas, naves industriales y locales comerciales.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-detector-humo.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-05</span></div></div><h3 data-es="Detección y alarmas" data-en="Detection & alarms">Detección y alarmas</h3><p data-es="Detectores de humo, sensores, luces estroboscópicas y alarmas que avisan a tiempo." data-en="Smoke detectors, sensors, strobe lights and alarms that warn on time.">Detectores de humo, sensores, luces estroboscópicas y alarmas que avisan a tiempo.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-extintor-co2-senal.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-06</span></div></div><h3 data-es="Señalética y evacuación" data-en="Signage & evacuation">Señalética y evacuación</h3><p data-es="Rutas de salida, letreros de prevención y planes de emergencia." data-en="Exit routes, prevention signs and emergency plans.">Rutas de salida, letreros de prevención y planes de emergencia.</p></div>
+    <div class="svc rv"><div class="ph ic-only"><div class="n"><span>SRV-07</span></div><svg class="i"><use href="#users"/></svg></div><h3 data-es="Capacitación" data-en="Training">Capacitación</h3><p data-es="Entrenamos a tu personal en uso de extintores, brigadas y simulacros de evacuación." data-en="We train your staff in extinguisher use, brigades and evacuation drills.">Entrenamos a tu personal en uso de extintores, brigadas y simulacros de evacuación.</p></div>
+    <div class="svc rv"><div class="ph" style="background-image:url('img/obra-valvula-sensor-flujo.jpg')" role="img" aria-label="Trabajo realizado por ATESEG"><div class="n"><span>SRV-08</span></div></div><h3 data-es="Inspección técnica" data-en="Technical inspection">Inspección técnica</h3><p data-es="Revisión de instalaciones y equipos para cumplir con el Cuerpo de Bomberos." data-en="Inspection of installations and equipment to comply with the Fire Department.">Revisión de instalaciones y equipos para cumplir con el Cuerpo de Bomberos.</p></div>
+    <div class="svc rv"><div class="ph ic-only"><div class="n"><span>SRV-09</span></div><svg class="i"><use href="#truck"/></svg></div><h3 data-es="Servicio a domicilio" data-en="On-site service">Servicio a domicilio</h3><p data-es="Retiro, recarga y entrega de extintores directamente en tu empresa o local." data-en="Pickup, recharge and delivery of extinguishers directly at your company.">Retiro, recarga y entrega de extintores directamente en tu empresa o local.</p></div>
   </div>
 </div></section>
 
-<section id="catalogo" class="alt"><div class="wrap">
-  <h2 data-es="Recargas y Suministros" data-en="Recharges & Supplies">Recargas y Suministros</h2>
-  <p class="lead" data-es="Venta y recarga profesional. Cotiza por WhatsApp y retira en nuestra tienda física." data-en="Professional sales and recharging. Quote via WhatsApp and pick up in store.">Venta y recarga profesional. Cotiza por WhatsApp y retira en nuestra tienda física.</p>
-  <div class="grid">
-    <article class="prod"><img src="extintor-pqs.jpg" alt="Extintor PQS" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"><div><h3 data-es="Extintor PQS (polvo químico)" data-en="PQS Extinguisher">Extintor PQS (polvo químico)</h3><p data-es="Para fuegos A, B y C. El más versátil para negocios y hogar." data-en="For A, B and C fires. Most versatile for business and home.">Para fuegos A, B y C. El más versátil para negocios y hogar.</p><a class="btn btn-g" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20PQS" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a></div></article>
-    <article class="prod"><img src="extintor-co2.jpg" alt="Extintor CO2" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"><div><h3 data-es="Extintor CO2" data-en="CO2 Extinguisher">Extintor CO2</h3><p data-es="Para fuegos B y C. No deja residuos: ideal para equipos electrónicos." data-en="For B and C fires. No residue: ideal for electronics.">Para fuegos B y C. No deja residuos: ideal para equipos electrónicos, servidores y laboratorios.</p><a class="btn btn-g" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20CO2" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a></div></article>
-    <article class="prod"><img src="extintor-foam.jpg" alt="Extintor Foam" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"><div><h3 data-es="Extintor Foam (espuma)" data-en="Foam Extinguisher">Extintor Foam (espuma)</h3><p data-es="Para fuegos A y B. Sofoca y enfría, excelente para hidrocarburos." data-en="For A and B fires. Excellent for hydrocarbon spills.">Para fuegos A y B. Sofoca y enfría, excelente para derrames de hidrocarburos.</p><a class="btn btn-g" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20Foam" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a></div></article>
+<!-- ===================== PROCESO ===================== -->
+<section id="proceso" class="sec-dark sec-grid"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="03 // Método de trabajo" data-en="03 // Work method">03 // Método de trabajo</span>
+      <h2 data-es="Cómo trabajamos" data-en="How we work">Cómo trabajamos</h2>
+      <p class="lead" data-es="Un proceso técnico de principio a fin, con el mismo equipo responsable en cada etapa." data-en="An end-to-end technical process, with the same team responsible at every stage.">Un proceso técnico de principio a fin, con el mismo equipo responsable en cada etapa.</p>
+    </div>
+    <div class="idx">03</div>
   </div>
-  <div style="margin-top:36px"><h2 style="font-size:2rem" data-es="Portafolio de servicios" data-en="Service Portfolio">Portafolio de servicios</h2>
-  <div class="pdf"><iframe src="brochure.pdf" title="Brochure ATESEG"></iframe></div></div>
-</div></section>
-
-<section id="calculadora"><div class="wrap">
-  <h2 data-es="Calculadora y Recordatorio de Recarga" data-en="Recharge Calculator & Reminder">Calculadora y Recordatorio de Recarga</h2>
-  <p class="lead" data-es="Ingresa la fecha de tu última recarga para conocer cuándo debes realizar el mantenimiento obligatorio." data-en="Enter the date of your last recharge to know when to perform mandatory maintenance.">Ingresa la fecha de tu última recarga para conocer cuándo debes realizar el mantenimiento obligatorio.</p>
-  
-  <div class="calc-box">
-    <label data-es="Fecha de última recarga:" data-en="Last recharge date:">Fecha de última recarga:</label>
-    <input type="date" id="fechaRecarga">
-    
-    <label data-es="Tipo de Extintor:" data-en="Extinguisher Type:">Tipo de Extintor:</label>
-    <select id="tipoExtintor">
-      <option value="1" data-es="PQS / Polvo Químico Seco (1 año)" data-en="PQS (1 year)">PQS / Polvo Químico Seco (1 año)</option>
-      <option value="1" data-es="CO2 (1 año - revisión rigurosa)" data-en="CO2 (1 year)">CO2 (1 año)</option>
-      <option value="1" data-es="Foam / Espuma (1 año)" data-en="Foam (1 year)">Foam / Espuma (1 año)</option>
-    </select>
-
-    <button class="btn btn-r" style="width:100%" onclick="calcularVencimiento()" data-es="Calcular próximo mantenimiento" data-en="Calculate next maintenance">Calcular próximo mantenimiento</button>
-    
-    <div class="calc-result" id="resultadoCalculo" data-es="Selecciona una fecha para calcular." data-en="Select a date to calculate.">Selecciona una fecha para calcular.</div>
-    <div class="calc-disclaimer" data-es="* Nota técnica orientativa sujeta a inspección física y normativas del Cuerpo de Bomberos." data-en="* Informative technical note subject to physical inspection.">Nota técnica orientativa sujeta a inspección física y normativas del Cuerpo de Bomberos.</div>
+  <div class="steps">
+    <div class="step rv"><div class="bar"><b>01</b><i></i></div><h3 data-es="Inspección" data-en="Inspection">Inspección</h3><p data-es="Visitamos tu local, medimos áreas y evaluamos el nivel de riesgo." data-en="We visit your site, measure areas and assess the risk level.">Visitamos tu local, medimos áreas y evaluamos el nivel de riesgo.</p></div>
+    <div class="step rv"><div class="bar"><b>02</b><i></i></div><h3 data-es="Diseño y cotización" data-en="Design & quote">Diseño y cotización</h3><p data-es="Definimos equipos, ubicación y sistema adecuado, con una cotización clara." data-en="We define equipment, layout and the right system, with a clear quote.">Definimos equipos, ubicación y sistema adecuado, con una cotización clara.</p></div>
+    <div class="step rv"><div class="bar"><b>03</b><i></i></div><h3 data-es="Instalación" data-en="Installation">Instalación</h3><p data-es="Montaje, pruebas y puesta en marcha a cargo de nuestro personal técnico." data-en="Assembly, testing and commissioning by our technical staff.">Montaje, pruebas y puesta en marcha a cargo de nuestro personal técnico.</p></div>
+    <div class="step rv"><div class="bar"><b>04</b><i></i></div><h3 data-es="Mantenimiento" data-en="Maintenance">Mantenimiento</h3><p data-es="Recargas, revisiones periódicas y capacitación para mantener todo operativo." data-en="Recharges, periodic checks and training to keep everything operational.">Recargas, revisiones periódicas y capacitación para mantener todo operativo.</p></div>
   </div>
 </div></section>
 
-<section id="fuego" class="alt"><div class="wrap">
-  <h2 data-es="¿Qué extintor uso según el fuego?" data-en="Which extinguisher should I use?">¿Qué extintor uso según el fuego?</h2>
-  <p class="lead" data-es="Usar el extintor equivocado puede empeorar un incendio. Toca una clase y revisa qué hacer." data-en="Using the wrong extinguisher can worsen a fire. Touch a class and review what to do.">Usar el extintor equivocado puede empeorar un incendio. Toca una clase y revisa qué hacer.</p>
+<!-- ===================== OBRAS ===================== -->
+<section id="obras" class="sec-white"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="Registro de obra" data-en="Project log">Registro de obra</span>
+      <h2 data-es="Trabajos realizados" data-en="Completed projects">Trabajos realizados</h2>
+      <p class="lead" data-es="Fotografías reales de instalaciones y equipos montados por nuestro personal técnico." data-en="Real photos of installations and equipment set up by our technical staff.">Fotografías reales de instalaciones y equipos montados por nuestro personal técnico.</p>
+    </div>
+    <div class="idx">◼</div>
+  </div>
+  <div class="gal">
+    <figure class="g-a rv"><img src="img/obra-cuarto-bombas.jpg" alt="Cuarto de bombas contra incendios" loading="lazy"><figcaption><b>OBR-01</b><span data-es="Cuarto de bombas contra incendios" data-en="Fire pump room">Cuarto de bombas contra incendios</span></figcaption></figure>
+    <figure class="rv"><img src="img/obra-valvula-sensor-flujo.jpg" alt="Válvula check y sensor de flujo" loading="lazy"><figcaption><b>OBR-02</b><span data-es="Válvula check y sensor de flujo" data-en="Check valve and flow sensor">Válvula check y sensor de flujo</span></figcaption></figure>
+    <figure class="rv"><img src="img/obra-tanque-bombas.jpg" alt="Sistema de bombeo y tanque" loading="lazy"><figcaption><b>OBR-03</b><span data-es="Sistema de bombeo y tanque hidroneumático" data-en="Pumping system and pressure tank">Sistema de bombeo y tanque hidroneumático</span></figcaption></figure>
+    <figure class="rv"><img src="img/obra-red-tuberias.jpg" alt="Red de tuberías contra incendios" loading="lazy"><figcaption><b>OBR-04</b><span data-es="Red de tuberías contra incendios" data-en="Fire pipe network">Red de tuberías contra incendios</span></figcaption></figure>
+    <figure class="rv"><img src="img/obra-gabinete.jpg" alt="Gabinete contra incendios" loading="lazy"><figcaption><b>OBR-05</b><span data-es="Gabinete contra incendios" data-en="Fire hose cabinet">Gabinete contra incendios</span></figcaption></figure>
+  </div>
+</div></section>
+
+<!-- ===================== CATÁLOGO ===================== -->
+<section id="catalogo" class="sec-white"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="04 // Equipos" data-en="04 // Equipment">04 // Equipos</span>
+      <h2 data-es="Recargas y suministros" data-en="Recharges & supplies">Recargas y suministros</h2>
+      <p class="lead" data-es="Venta y recarga profesional. Cotiza por WhatsApp y retira en nuestra tienda física." data-en="Professional sales and recharge. Quote via WhatsApp and pick up in store.">Venta y recarga profesional. Cotiza por WhatsApp y retira en nuestra tienda física.</p>
+    </div>
+    <div class="idx">04</div>
+  </div>
+
+  <div class="prod-grid">
+    <article class="prod rv">
+      <div class="ph"><span class="ref">EXT-PQS</span><img src="extintor-pqs.jpg" alt="Extintor PQS" loading="lazy" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"></div>
+      <div class="pb">
+        <h3 data-es="Extintor PQS" data-en="PQS extinguisher">Extintor PQS</h3>
+        <p data-es="Polvo químico seco. El más versátil para negocios y hogar." data-en="Dry chemical powder. The most versatile for business and home.">Polvo químico seco. El más versátil para negocios y hogar.</p>
+        <table><tr><td data-es="Clases" data-en="Classes">Clases</td><td>A · B · C</td></tr><tr><td data-es="Uso" data-en="Use">Uso</td><td data-es="Comercio / industria" data-en="Retail / industry">Comercio / industria</td></tr></table>
+        <a class="btn btn-k btn-sm" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20PQS" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a>
+      </div>
+    </article>
+    <article class="prod rv">
+      <div class="ph"><span class="ref">EXT-CO2</span><img src="extintor-co2.jpg" alt="Extintor CO2" loading="lazy" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"></div>
+      <div class="pb">
+        <h3 data-es="Extintor CO2" data-en="CO2 extinguisher">Extintor CO2</h3>
+        <p data-es="No deja residuos: ideal para equipos electrónicos, servidores y laboratorios." data-en="Leaves no residue: ideal for electronics, servers and labs.">No deja residuos: ideal para equipos electrónicos, servidores y laboratorios.</p>
+        <table><tr><td data-es="Clases" data-en="Classes">Clases</td><td>B · C</td></tr><tr><td data-es="Uso" data-en="Use">Uso</td><td data-es="Eléctrico / electrónico" data-en="Electrical / electronic">Eléctrico / electrónico</td></tr></table>
+        <a class="btn btn-k btn-sm" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20CO2" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a>
+      </div>
+    </article>
+    <article class="prod rv">
+      <div class="ph"><span class="ref">EXT-FOAM</span><img src="extintor-foam.jpg" alt="Extintor Foam" loading="lazy" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"></div>
+      <div class="pb">
+        <h3 data-es="Extintor Foam" data-en="Foam extinguisher">Extintor Foam</h3>
+        <p data-es="Espuma que sofoca y enfría. Excelente para derrames de hidrocarburos." data-en="Foam that smothers and cools. Excellent for hydrocarbon spills.">Espuma que sofoca y enfría. Excelente para derrames de hidrocarburos.</p>
+        <table><tr><td data-es="Clases" data-en="Classes">Clases</td><td>A · B</td></tr><tr><td data-es="Uso" data-en="Use">Uso</td><td data-es="Combustibles / talleres" data-en="Fuels / workshops">Combustibles / talleres</td></tr></table>
+        <a class="btn btn-k btn-sm" href="https://wa.me/593988257080?text=Hola,%20quisiera%20cotizar%20un%20Extintor%20Foam" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg><span data-es="Cotizar" data-en="Quote">Cotizar</span></a>
+      </div>
+    </article>
+  </div>
+
+  <div class="caps rv">
+    <div class="lab" data-es="Capacidades disponibles" data-en="Available sizes">Capacidades disponibles</div>
+    <ul><li>2<small>LB</small></li><li>5<small>LB</small></li><li>10<small>LB</small></li><li>20<small>LB</small></li><li>50<small>LB</small></li><li>100<small>LB</small></li><li>150<small>LB</small></li></ul>
+  </div>
+
+  <div class="brochure">
+    <div class="brochure-hd">
+      <h3 data-es="Portafolio de servicios" data-en="Service portfolio">Portafolio de servicios</h3>
+      <a class="btn btn-line btn-sm" href="brochure.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#dl"/></svg><span data-es="Abrir PDF" data-en="Open PDF">Abrir PDF</span></a>
+    </div>
+    <div class="pdf corners"><iframe src="brochure.pdf" title="Brochure ATESEG" loading="lazy"></iframe></div>
+  </div>
+</div></section>
+
+<!-- ===================== CALCULADORA ===================== -->
+<section id="calculadora" class="sec-light sec-grid"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="05 // Herramienta" data-en="05 // Tool">05 // Herramienta</span>
+      <h2 data-es="Calculadora de recarga" data-en="Recharge calculator">Calculadora de recarga</h2>
+      <p class="lead" data-es="Ingresa la fecha de tu última recarga para conocer cuándo debes realizar el mantenimiento obligatorio." data-en="Enter the date of your last recharge to know when mandatory maintenance is due.">Ingresa la fecha de tu última recarga para conocer cuándo debes realizar el mantenimiento obligatorio.</p>
+    </div>
+    <div class="idx">05</div>
+  </div>
+  <div class="console-wrap">
+    <div class="console-info">
+      <h3 data-es="Mantén tus equipos en regla" data-en="Keep your equipment compliant">Mantén tus equipos en regla</h3>
+      <p data-es="Un extintor vencido no protege y puede costarte la inspección de bomberos." data-en="An expired extinguisher does not protect and may fail the fire inspection.">Un extintor vencido no protege y puede costarte la inspección de bomberos.</p>
+      <ul>
+        <li data-es="Recarga obligatoria al menos una vez al año." data-en="Mandatory recharge at least once a year.">Recarga obligatoria al menos una vez al año.</li>
+        <li data-es="Recarga inmediata después de cualquier uso, aunque sea parcial." data-en="Immediate recharge after any use, even partial.">Recarga inmediata después de cualquier uso, aunque sea parcial.</li>
+        <li data-es="Retiramos y entregamos en tu local con el taller móvil." data-en="We pick up and deliver at your site with our mobile workshop.">Retiramos y entregamos en tu local con el taller móvil.</li>
+      </ul>
+    </div>
+    <div class="console corners">
+      <div class="console-hd"><i></i><i></i><i></i><span data-es="ateseg // control de recarga" data-en="ateseg // recharge control">ateseg // control de recarga</span></div>
+      <div class="console-bd">
+        <label for="fechaRecarga" data-es="Fecha de última recarga" data-en="Last recharge date">Fecha de última recarga</label>
+        <input type="date" id="fechaRecarga">
+        <label for="tipoExtintor" data-es="Tipo de extintor" data-en="Extinguisher type">Tipo de extintor</label>
+        <select id="tipoExtintor">
+          <option value="1" data-es="PQS / Polvo químico seco (1 año)" data-en="PQS / Dry chemical (1 year)">PQS / Polvo químico seco (1 año)</option>
+          <option value="1" data-es="CO2 (1 año)" data-en="CO2 (1 year)">CO2 (1 año)</option>
+          <option value="1" data-es="Foam / Espuma (1 año)" data-en="Foam (1 year)">Foam / Espuma (1 año)</option>
+        </select>
+        <button class="btn btn-r" style="width:100%" onclick="calcularVencimiento()"><span data-es="Calcular próximo mantenimiento" data-en="Calculate next maintenance">Calcular próximo mantenimiento</span></button>
+        <div class="calc-result" id="resultadoCalculo" data-es="&gt; Selecciona una fecha para calcular." data-en="&gt; Select a date to calculate.">&gt; Selecciona una fecha para calcular.</div>
+        <div class="calc-disclaimer" data-es="* Nota técnica orientativa sujeta a inspección física y normativas del Cuerpo de Bomberos." data-en="* Guidance only, subject to physical inspection and Fire Department regulations.">* Nota técnica orientativa sujeta a inspección física y normativas del Cuerpo de Bomberos.</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ===================== CLASES DE FUEGO ===================== -->
+<section id="fuego" class="sec-white"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="06 // Guía técnica" data-en="06 // Technical guide">06 // Guía técnica</span>
+      <h2 data-es="¿Qué extintor uso según el fuego?" data-en="Which extinguisher for each fire?">¿Qué extintor uso según el fuego?</h2>
+      <p class="lead" data-es="Usar el extintor equivocado puede empeorar un incendio. Toca una clase y revisa qué hacer." data-en="Using the wrong extinguisher can make a fire worse. Tap a class and check what to do.">Usar el extintor equivocado puede empeorar un incendio. Toca una clase y revisa qué hacer.</p>
+    </div>
+    <div class="idx">06</div>
+  </div>
   <div class="tabs" id="tabs" role="group" aria-label="Clases de fuego"></div>
   <div class="panel" id="panel" aria-live="polite"></div>
 </div></section>
 
-<section id="faq"><div class="wrap">
-  <h2 data-es="Preguntas Frecuentes (FAQ)" data-en="Frequently Asked Questions">Preguntas Frecuentes (FAQ)</h2>
-  <p class="lead" data-es="Resolvemos tus dudas sobre normativas, vencimientos y cantidad de equipos necesarios." data-en="We answer your questions about regulations, expirations, and equipment needed.">Resolvemos tus dudas sobre normativas, vencimientos y cantidad de equipos necesarios.</p>
-  
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="sec-light"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="07 // Preguntas frecuentes" data-en="07 // FAQ">07 // Preguntas frecuentes</span>
+      <h2 data-es="Dudas técnicas" data-en="Technical questions">Dudas técnicas</h2>
+      <p class="lead" data-es="Normativas, vencimientos y cantidad de equipos necesarios." data-en="Regulations, expiry dates and how much equipment you need.">Normativas, vencimientos y cantidad de equipos necesarios.</p>
+    </div>
+    <div class="idx">07</div>
+  </div>
   <div class="faq-list">
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span data-es="¿Cada cuánto tiempo se debe recargar un extintor?" data-en="How often should an extinguisher be recharged?">¿Cada cuánto tiempo se debe recargar un extintor?</span> <span>+</span></div>
-      <div class="faq-a" data-es="Por normativa técnica y seguridad, los extintores portátiles deben recargarse obligatoriamente al menos una vez al año, o inmediatamente después de cualquier uso parcial o total." data-en="By technical regulations, portable extinguishers must be recharged at least once a year, or immediately after any use.">Por normativa técnica y seguridad, los extintores portátiles deben recargarse obligatoriamente al menos una vez al año, o inmediatamente después de cualquier uso parcial o total.</div>
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="k">Q.01</span><span data-es="¿Cada cuánto tiempo se debe recargar un extintor?" data-en="How often should an extinguisher be recharged?">¿Cada cuánto tiempo se debe recargar un extintor?</span><span class="pm">+</span></div>
+      <div class="faq-a" data-es="Por normativa técnica y seguridad, los extintores portátiles deben recargarse obligatoriamente al menos una vez al año, o inmediatamente después de cualquier uso parcial o total." data-en="By technical regulations, portable extinguishers must be recharged at least once a year, or immediately after any partial or full use.">Por normativa técnica y seguridad, los extintores portátiles deben recargarse obligatoriamente al menos una vez al año, o inmediatamente después de cualquier uso parcial o total.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span data-es="¿Cómo saber cuándo vence un extintor?" data-en="How to know when an extinguisher expires?">¿Cómo saber cuándo vence un extintor?</span> <span>+</span></div>
-      <div class="faq-a" data-es="Cada equipo cuenta con una tarjeta de control o collarín visible donde se indica la fecha de la última recarga y la fecha de expiración estimada (generalmente 12 meses)." data-en="Each equipment has a visible control card indicating the date of the last recharge and estimated expiration (usually 12 months).">Cada equipo cuenta con una tarjeta de control o collarín visible donde se indica la fecha de la última recarga y la fecha de expiración estimada (generalmente 12 meses).</div>
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="k">Q.02</span><span data-es="¿Cómo saber cuándo vence un extintor?" data-en="How do I know when an extinguisher expires?">¿Cómo saber cuándo vence un extintor?</span><span class="pm">+</span></div>
+      <div class="faq-a" data-es="Cada equipo cuenta con una tarjeta de control o collarín visible donde se indica la fecha de la última recarga y la fecha de expiración estimada (generalmente 12 meses)." data-en="Each unit has a visible control card or collar showing the last recharge date and the estimated expiry date (usually 12 months).">Cada equipo cuenta con una tarjeta de control o collarín visible donde se indica la fecha de la última recarga y la fecha de expiración estimada (generalmente 12 meses).</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span data-es="¿Cuántos extintores necesita un local comercial?" data-en="How many extinguishers does a commercial premises need?">¿Cuántos extintores necesita un local comercial?</span> <span>+</span></div>
-      <div class="faq-a" data-es="Depende de los metros cuadrados y el nivel de riesgo. Por lo general, se exige al menos un extintor multipropósito ABC por cada 200 metros cuadrados de superficie, ubicado en un área visible y de fácil acceso (distancia máxima de recorrido de 15 metros)." data-en="It depends on square meters and risk level. Generally, at least one ABC multipurpose extinguisher is required per 200 square meters.">Depende de los metros cuadrados y el nivel de riesgo. Por lo general, se exige al menos un extintor multipropósito ABC por cada 200 metros cuadrados de superficie, ubicado en un área visible y de fácil acceso (distancia máxima de recorrido de 15 metros).</div>
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="k">Q.03</span><span data-es="¿Cuántos extintores necesita un local comercial?" data-en="How many extinguishers does a shop need?">¿Cuántos extintores necesita un local comercial?</span><span class="pm">+</span></div>
+      <div class="faq-a" data-es="Depende de los metros cuadrados y el nivel de riesgo. Por lo general, se exige al menos un extintor multipropósito ABC por cada 200 metros cuadrados de superficie, ubicado en un área visible y de fácil acceso (distancia máxima de recorrido de 15 metros)." data-en="It depends on the floor area and risk level. Generally, at least one ABC multipurpose extinguisher is required per 200 square meters, in a visible and accessible spot (maximum travel distance of 15 meters).">Depende de los metros cuadrados y el nivel de riesgo. Por lo general, se exige al menos un extintor multipropósito ABC por cada 200 metros cuadrados de superficie, ubicado en un área visible y de fácil acceso (distancia máxima de recorrido de 15 metros).</div>
     </div>
   </div>
 </div></section>
 
-<section id="blog" class="alt"><div class="wrap">
-  <h2 data-es="Consejos y Seguridad" data-en="Safety Tips & Blog">Consejos y Seguridad</h2>
-  <p class="lead" data-es="Artículos informativos optimizados para mantener seguro tu hogar o empresa en Santo Domingo." data-en="Informative articles optimized to keep your home or business safe in Santo Domingo.">Artículos informativos optimizados para mantener seguro tu hogar o empresa en Santo Domingo.</p>
-  
+<!-- ===================== BLOG ===================== -->
+<section id="blog" class="sec-white"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="08 // Consejos" data-en="08 // Tips">08 // Consejos</span>
+      <h2 data-es="Consejos y seguridad" data-en="Safety tips">Consejos y seguridad</h2>
+      <p class="lead" data-es="Información para mantener seguro tu hogar o empresa en Santo Domingo." data-en="Information to keep your home or business safe in Santo Domingo.">Información para mantener seguro tu hogar o empresa en Santo Domingo.</p>
+    </div>
+    <div class="idx">08</div>
+  </div>
   <div class="blog-grid">
-    <article class="blog-card">
-      <h3 data-es="Importancia de los extintores en Santo Domingo" data-en="Importance of extinguishers in Santo Domingo">Importancia de los extintores en Santo Domingo</h3>
-      <p data-es="Descubre por qué contar con equipos certificados en comercios e industrias de la localidad previene pérdidas humanas y materiales ante conatos de incendio." data-en="Discover why having certified equipment in local businesses prevents losses.">Descubre por qué contar con equipos certificados en comercios e industrias de la localidad previene pérdidas humanas y materiales ante conatos de incendio.</p>
+    <article class="blog-card corners rv">
+      <div class="meta"><span data-es="Artículo · Prevención" data-en="Article · Prevention">Artículo · Prevención</span><span>ART-01</span></div>
+      <h3 data-es="Importancia de los extintores en Santo Domingo" data-en="Why extinguishers matter in Santo Domingo">Importancia de los extintores en Santo Domingo</h3>
+      <p data-es="Por qué contar con equipos certificados en comercios e industrias de la localidad previene pérdidas humanas y materiales ante conatos de incendio." data-en="Why certified equipment in local shops and industries prevents human and material losses when a fire starts.">Por qué contar con equipos certificados en comercios e industrias de la localidad previene pérdidas humanas y materiales ante conatos de incendio.</p>
     </article>
-    <article class="blog-card">
-      <h3 data-es="Normativa de seguridad contra incendios para locales" data-en="Fire safety regulations for businesses">Normativa de seguridad contra incendios para locales</h3>
-      <p data-es="Todo lo que los administradores y dueños de negocios deben cumplir para aprobar las inspecciones del Cuerpo de Bomberos local." data-en="Everything business owners must comply with to pass local Fire Department inspections.">Todo lo que los administradores y dueños de negocios deben cumplir para aprobar las inspecciones del Cuerpo de Bomberos local.</p>
+    <article class="blog-card corners rv">
+      <div class="meta"><span data-es="Artículo · Normativa" data-en="Article · Regulations">Artículo · Normativa</span><span>ART-02</span></div>
+      <h3 data-es="Normativa contra incendios para locales" data-en="Fire regulations for businesses">Normativa contra incendios para locales</h3>
+      <p data-es="Lo que administradores y dueños de negocios deben cumplir para aprobar las inspecciones del Cuerpo de Bomberos local." data-en="What managers and business owners must comply with to pass local Fire Department inspections.">Lo que administradores y dueños de negocios deben cumplir para aprobar las inspecciones del Cuerpo de Bomberos local.</p>
     </article>
   </div>
 </div></section>
 
-<footer>&copy; 2026 ATESEG Cia. Ltda. <span data-es="Todos los derechos reservados. Permisos comerciales y de bomberos vigentes en Santo Domingo, Ecuador." data-en="All rights reserved.">Todos los derechos reservados. Permisos comerciales y de bomberos vigentes en Santo Domingo, Ecuador.</span></footer>
+<!-- ===================== UBICACIÓN / CONTACTO ===================== -->
+<section id="ubicacion" class="sec-light sec-grid"><div class="wrap">
+  <div class="sec-head">
+    <div>
+      <span class="code" data-es="09 // Contacto" data-en="09 // Contact">09 // Contacto</span>
+      <h2 data-es="Dónde ubicarnos" data-en="Where to find us">Dónde ubicarnos</h2>
+      <p class="lead" data-es="Atención en tienda y servicio técnico a domicilio en Santo Domingo, Ecuador." data-en="In-store service and on-site technical service in Santo Domingo, Ecuador.">Atención en tienda y servicio técnico a domicilio en Santo Domingo, Ecuador.</p>
+    </div>
+    <div class="idx">09</div>
+  </div>
+  <div class="ct">
+    <div class="col">
+      <div class="addr">
+        <span class="code" data-es="Matriz" data-en="Head office">Matriz</span>
+        <h3 style="margin-top:8px">Av. Tsáchila y Río Zamora</h3>
+        <p>Santo Domingo de los Tsáchilas, Ecuador</p>
+      </div>
+      <dl class="hours">
+        <dt data-es="Lun – Sáb" data-en="Mon – Sat">Lun – Sáb</dt><dd>08:00 – 18:00</dd>
+        <dt data-es="Domicilio" data-en="On-site">Domicilio</dt><dd data-es="Retiro, recarga y entrega" data-en="Pickup, recharge & delivery">Retiro, recarga y entrega</dd>
+      </dl>
+      <a class="btn btn-wa" href="https://wa.me/593988257080" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp 0988257080</a>
+      <a class="btn btn-wa" href="https://wa.me/593980677550" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp 0980677550</a>
+      <a class="btn btn-r" href="tel:0988257080"><svg class="i"><use href="#ph"/></svg><span data-es="Llamar ahora" data-en="Call now">Llamar ahora</span></a>
+      <a class="btn ig" href="https://www.instagram.com/atesegsd/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg>Instagram @atesegsd</a>
+      <a class="btn btn-line" href="https://sites.google.com/view/ateseg/contactanos" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span data-es="Abrir en Google Maps" data-en="Open in Google Maps">Abrir en Google Maps</span></a>
+    </div>
+    <div class="map"><iframe title="Mapa ATESEG" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.791535284305!2d-79.1712!3d-0.2522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTUnMDguMCJTIDc5wrAxMCcxNi4zIlc!5e0!3m2!1ses!2sec!4v1620000000000!5m2!1ses!2sec"></iframe></div>
+  </div>
+</div></section>
 
-<!-- Botón flotante de Tienda junto a WhatsApp -->
-<a class="floating-cart-btn" href="tienda.html" aria-label="Ir a la Tienda">
-  <svg class="i"><use href="#cart"/></svg>
-  <span data-es="Tienda" data-en="Store">Tienda</span>
-</a>
+<!-- ===================== CTA ===================== -->
+<div class="hz"></div>
+<div class="cta-band"><div class="wrap">
+  <h2 data-es="¿Tu local cumple con la normativa contra incendios?" data-en="Is your site compliant with fire regulations?">¿Tu local cumple con la normativa contra incendios?</h2>
+  <div class="btns">
+    <a class="btn btn-w" href="https://wa.me/593988257080?text=Hola,%20quisiera%20una%20inspección%20técnica" target="_blank" rel="noopener"><svg class="i"><use href="#clip"/></svg><span data-es="Solicitar inspección" data-en="Request inspection">Solicitar inspección</span></a>
+    <a class="btn btn-k" href="tienda.html"><svg class="i"><use href="#cart"/></svg><span data-es="Ver tienda" data-en="Visit store">Ver tienda</span></a>
+  </div>
+</div></div>
 
+<footer>
+  <div class="wrap ft">
+    <div>
+      <span class="plate"><img src="logo-ateseg.jpg" alt="ATESEG" loading="lazy" onerror="this.onerror=null;this.parentElement.style.display='none'"></span>
+      <p data-es="Sistemas de seguridad contra incendios. Venta, recarga, instalación, mantenimiento y capacitación en Santo Domingo de los Tsáchilas." data-en="Fire protection systems. Sales, recharge, installation, maintenance and training in Santo Domingo de los Tsáchilas.">Sistemas de seguridad contra incendios. Venta, recarga, instalación, mantenimiento y capacitación en Santo Domingo de los Tsáchilas.</p>
+    </div>
+    <div>
+      <h4 data-es="Navegación" data-en="Navigation">Navegación</h4>
+      <ul>
+        <li><a href="#equipo" data-es="Verificar personal" data-en="Verify staff">Verificar personal</a></li>
+        <li><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
+        <li><a href="#catalogo" data-es="Equipos" data-en="Equipment">Equipos</a></li>
+        <li><a href="#calculadora" data-es="Calculadora de recarga" data-en="Recharge calculator">Calculadora de recarga</a></li>
+        <li><a href="#faq" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</a></li>
+        <li><a href="tienda.html" data-es="Cotización de productos" data-en="Product quotes">Cotización de productos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-es="Contacto" data-en="Contact">Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/593988257080" target="_blank" rel="noopener">WhatsApp 0988257080</a></li>
+        <li><a href="https://wa.me/593980677550" target="_blank" rel="noopener">WhatsApp 0980677550</a></li>
+        <li><a href="https://www.instagram.com/atesegsd/" target="_blank" rel="noopener">Instagram @atesegsd</a></li>
+        <li>Av. Tsáchila y Río Zamora</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span>&copy; 2026 ATESEG Cia. Ltda. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></span>
+    <span data-es="Permisos comerciales y de bomberos vigentes · Santo Domingo, Ecuador" data-en="Valid commercial and fire permits · Santo Domingo, Ecuador">Permisos comerciales y de bomberos vigentes · Santo Domingo, Ecuador</span>
+  </div>
+</footer>
+
+<a class="floating-cart-btn" href="tienda.html" aria-label="Ir a la Tienda"><svg class="i"><use href="#cart"/></svg><span data-es="Tienda" data-en="Store">Tienda</span></a>
 <a class="wa" href="https://wa.me/593988257080" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="i"><use href="#chat"/></svg></a>
 
 <script src="datos.js"></script>
@@ -437,7 +815,7 @@ footer{background:var(--ink);color:#bbb;text-align:center;padding:26px 20px;font
 const W='593988257080';
 const clases=[
  {k:'A',c:'#2e7d32',t_es:'Sólidos comunes',t_en:'Common solids',m_es:'Madera, papel y tela',m_en:'Wood, paper, cloth',e_es:'Agua o extintor ABC',e_en:'Water or ABC extinguisher',s:'PQS y Foam'},
- {k:'B',c:'#c62828',t_es:'Líquidos inflamables',t_en:'Flammable liquids',m_es:'Gasolina, aceite y pintura',m_en:'Gasoline, oil, paint',e_es:'Polvo químico o CO₂',e_en:'Dry chemical or CO₂',s:'PQS, CO2 y Foam'},
+ {k:'B',c:'#d7141e',t_es:'Líquidos inflamables',t_en:'Flammable liquids',m_es:'Gasolina, aceite y pintura',m_en:'Gasoline, oil, paint',e_es:'Polvo químico o CO₂',e_en:'Dry chemical or CO₂',s:'PQS, CO2 y Foam'},
  {k:'C',c:'#1565c0',t_es:'Equipos eléctricos',t_en:'Electrical equipment',m_es:'Equipos eléctricos energizados',m_en:'Energized electrical equipment',e_es:'CO₂ o polvo químico',e_en:'CO₂ or dry chemical',s:'PQS y CO2',w_es:'Nunca uses agua.',w_en:'Never use water.'},
  {k:'D',c:'#6a1b9a',t_es:'Metales combustibles',t_en:'Combustible metals',m_es:'Magnesio, sodio',m_en:'Magnesium, sodium',e_es:'Extintor especial de polvo seco',e_en:'Special dry powder extinguisher'},
  {k:'K',c:'#e65100',t_es:'Aceites y grasas de cocina',t_en:'Cooking oils and fats',m_es:'Aceites y grasas de cocina',m_en:'Cooking oils and fats',e_es:'Extintor especial de acetato de potasio',e_en:'Special potassium acetate extinguisher'}
@@ -445,41 +823,35 @@ const clases=[
 
 let currentLang = 'es';
 let trabajadoresActivos = [];
+let claseActual = 'A';
 
 const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
 function show(k){
+ claseActual = k;
  const x=clases.find(c=>c.k===k);
  panel.style.setProperty('--c',x.c);
  [...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
- const t = currentLang === 'es' ? x.t_es : x.t_en;
- const m = currentLang === 'es' ? x.m_es : x.m_en;
- const e = currentLang === 'es' ? x.e_es : x.e_en;
- const warn = currentLang === 'es' ? x.w_es : x.w_en;
- const whatBurn = currentLang === 'es' ? 'Qué arde' : 'What burns';
- const extLabel = currentLang === 'es' ? 'Extintor' : 'Extinguisher';
- 
- panel.innerHTML=`<div class="big">${x.k}</div><div><h3>Clase ${x.k}: ${t}</h3>
- ${warn?`<div class="warn" style="display:block">${warn}</div>`:''}
- <dl><dt>${whatBurn}</dt><dd>${m}</dd><dt>${extLabel}</dt><dd>${e}</dd></dl>
- ${x.s?`<span class="tag">En ATESEG: ${x.s}</span>`:`<span class="tag sp">${currentLang==='es'?'Equipo especial: consulta disponibilidad':'Special equipment: check availability'}</span><a class="btn btn-g" style="padding:8px 14px;font-size:.9rem" target="_blank" rel="noopener" href="https://wa.me/${W}">Cotizar</a>`}</div>`;
+ const es = currentLang === 'es';
+ const t = es ? x.t_es : x.t_en, m = es ? x.m_es : x.m_en, e = es ? x.e_es : x.e_en, warn = es ? x.w_es : x.w_en;
+ panel.innerHTML=`<div class="big">${x.k}</div><div><h3>${es?'Clase':'Class'} ${x.k}: ${t}</h3>
+ ${warn?`<div class="warn">⚠ ${warn}</div>`:''}
+ <dl><dt>${es?'Qué arde':'What burns'}</dt><dd>${m}</dd><dt>${es?'Extintor':'Extinguisher'}</dt><dd>${e}</dd></dl>
+ ${x.s?`<span class="tag">${es?'En ATESEG':'At ATESEG'}: ${x.s}</span>`:`<span class="tag sp">${es?'Equipo especial: consulta disponibilidad':'Special equipment: check availability'}</span><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/${W}">${es?'Cotizar':'Quote'}</a>`}</div>`;
 }
-
 function initTabs(){
  tabs.innerHTML='';
  clases.forEach(x=>{
   const b=document.createElement('button');b.className='tab';b.dataset.k=x.k;b.style.setProperty('--c',x.c);b.textContent=x.k;b.setAttribute('aria-label','Clase '+x.k);b.onclick=()=>show(x.k);tabs.appendChild(b);
  });
- show('A');
+ show(claseActual);
 }
 initTabs();
 
 function verificarClave() {
   const input = document.getElementById('passwordInput').value;
   const error = document.getElementById('authError');
-  
   if (input === 'Ateseg777') {
     trabajadoresActivos = typeof trabajadores !== 'undefined' ? trabajadores : [];
-    
     document.getElementById('authContainer').style.display = 'none';
     document.getElementById('workersSection').style.display = 'block';
     renderWorkers(trabajadoresActivos);
@@ -492,46 +864,55 @@ function calcularVencimiento(){
  const val = document.getElementById('fechaRecarga').value;
  const res = document.getElementById('resultadoCalculo');
  if(!val){
-  res.textContent = currentLang === 'es' ? 'Por favor selecciona una fecha válida.' : 'Please select a valid date.';
+  res.textContent = currentLang === 'es' ? '> Por favor selecciona una fecha válida.' : '> Please select a valid date.';
   return;
  }
  const [anio, mes, dia] = val.split('-').map(Number);
  const fecha = new Date(anio + 1, mes - 1, dia);
- const options = { year: 'numeric', month: 'long', day: 'numeric' };
- const fechaStr = fecha.toLocaleDateString(currentLang === 'es' ? 'es-ES' : 'en-US', options);
- res.innerHTML = currentLang === 'es' ? 
-  `⚠️ Tu próxima recarga obligatoria vence el: <b style="color:var(--red)">${fechaStr}</b>` : 
-  `⚠️ Your next mandatory recharge expires on: <b style="color:var(--red)">${fechaStr}</b>`;
+ const fechaStr = fecha.toLocaleDateString(currentLang === 'es' ? 'es-ES' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+ const hoy = new Date(); hoy.setHours(0,0,0,0);
+ const dias = Math.round((fecha - hoy) / 86400000);
+ let estado;
+ if (currentLang === 'es') {
+   estado = dias < 0 ? `ESTADO: <b>VENCIDO hace ${Math.abs(dias)} días</b> — solicita tu recarga ya.` : `ESTADO: vigente · faltan ${dias} días.`;
+   res.innerHTML = `&gt; Próxima recarga obligatoria: <b>${fechaStr}</b><br>&gt; ${estado}`;
+ } else {
+   estado = dias < 0 ? `STATUS: <b>EXPIRED ${Math.abs(dias)} days ago</b> — request your recharge now.` : `STATUS: valid · ${dias} days left.`;
+   res.innerHTML = `&gt; Next mandatory recharge: <b>${fechaStr}</b><br>&gt; ${estado}`;
+ }
 }
 
 function toggleFaq(el){
  const item = el.parentElement;
  item.classList.toggle('active');
- const span = el.querySelector('span:last-child');
- span.textContent = item.classList.contains('active') ? '-' : '+';
+ el.querySelector('.pm').textContent = item.classList.contains('active') ? '−' : '+';
 }
+
+function toggleMenu(){
+ document.getElementById('menuLinks').classList.toggle('open');
+}
+document.querySelectorAll('#menuLinks a').forEach(a => a.addEventListener('click', () => document.getElementById('menuLinks').classList.remove('open')));
 
 function aplicarTema(t){
  document.body.setAttribute('data-theme', t);
- document.querySelector('.theme-btn').textContent = t === 'dark' ? '☀️' : '🌙';
 }
-
 function toggleTheme(){
  const t = document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
  aplicarTema(t);
  try { localStorage.setItem('ateseg_tema', t); } catch(e){}
 }
-
 try { if (localStorage.getItem('ateseg_tema') === 'dark') aplicarTema('dark'); } catch(e){}
 
 function toggleLang(){
  currentLang = currentLang === 'es' ? 'en' : 'es';
+ document.documentElement.lang = currentLang;
  document.getElementById('langBtn').textContent = currentLang === 'es' ? 'EN' : 'ES';
- 
  document.querySelectorAll('[data-es]').forEach(el=>{
   const text = el.getAttribute(`data-${currentLang}`);
   if(text) el.innerHTML = text;
  });
+ const s = document.getElementById('searchInput');
+ if (s) s.placeholder = currentLang === 'es' ? 'Buscar por nombre, cargo o área' : 'Search by name, role or area';
  initTabs();
 }
 
@@ -539,52 +920,37 @@ function acceptCookies(){
  document.getElementById('cookie-banner').style.display = 'none';
  try { localStorage.setItem('ateseg_cookies', '1'); } catch(e){}
 }
-
 try { if (localStorage.getItem('ateseg_cookies') === '1') document.getElementById('cookie-banner').style.display = 'none'; } catch(e){}
 
 function escaparHTML(str) {
-  return String(str ?? '').replace(/[&<>'"]/g, 
-    tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag)
-  );
+  return String(str ?? '').replace(/[&<>'"]/g, tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag));
 }
 
 function renderWorkers(a){
   const g = document.getElementById('workersList');
   g.innerHTML = '';
-  
   const titulos = {
     1: "Nivel 1: Dirección y Gerencia",
     2: "Nivel 2: Mandos Medios y Administración",
     3: "Nivel 3: Operación y Soporte Técnico"
   };
-
   const agrupados = { 1: [], 2: [], 3: [], otros: [] };
   a.forEach(w => {
     const n = w.nivel || 'otros';
-    if(agrupados[n]) agrupados[n].push(w);
-    else agrupados.otros.push(w);
+    if(agrupados[n]) agrupados[n].push(w); else agrupados.otros.push(w);
   });
-
   Object.keys(agrupados).forEach(nivel => {
     if(agrupados[nivel].length === 0) return;
-
     const sec = document.createElement('div');
     sec.className = 'lvl-section';
-    if (titulos[nivel]) {
-        sec.innerHTML = `<h3 class="lvl-title">${titulos[nivel]}</h3>`;
-    } else if (nivel === 'otros') {
-        sec.innerHTML = `<h3 class="lvl-title">Otros Colaboradores</h3>`;
-    }
-
+    sec.innerHTML = `<h3 class="lvl-title">${titulos[nivel] || 'Otros Colaboradores'}</h3>`;
     const grid = document.createElement('div');
     grid.className = 'lvl-grid';
-
     agrupados[nivel].forEach(w => {
       const rc = w.recargaAhora && w.whatsapp ? `<a class="rc" href="https://wa.me/${escaparHTML(w.whatsapp)}?text=${encodeURIComponent('Hola ' + w.nombre + ', deseo solicitar recarga')}" target="_blank" rel="noopener">Solicitar recarga ahora</a>` : '';
-      
       const d = document.createElement('div');
       d.className = 'wk';
-      d.innerHTML = `<div><div class="wh"><img src="${escaparHTML(w.foto)}" alt="${escaparHTML(w.nombre)}" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"><div><h3>${escaparHTML(w.nombre)}</h3><p class="role">${escaparHTML(w.cargo)}</p></div></div>
+      d.innerHTML = `<div><div class="wh"><img src="${escaparHTML(w.foto)}" alt="${escaparHTML(w.nombre)}" loading="lazy" onerror="this.onerror=null;this.src='logo-ateseg.jpg'"><div><h3>${escaparHTML(w.nombre)}</h3><p class="role">${escaparHTML(w.cargo)}</p></div></div>
       <p><strong>Edad:</strong> ${escaparHTML(String(w.edad))}</p>
       <span class="bd ${w.activo?'ok':'no'}">${w.activo?'Activo y vigente':'Inactivo'}</span><br>
       <span class="bd ar">Área: ${escaparHTML(w.area)}</span>
@@ -592,7 +958,6 @@ function renderWorkers(a){
       ${rc}`;
       grid.appendChild(d);
     });
-
     sec.appendChild(grid);
     g.appendChild(sec);
   });
@@ -600,16 +965,21 @@ function renderWorkers(a){
 
 document.getElementById('searchInput')?.addEventListener('input', e => {
   const q = e.target.value.trim().toLowerCase();
-  renderWorkers(trabajadoresActivos.filter(w => 
-    String(w.nombre || '').toLowerCase().includes(q) || 
-    String(w.cargo || '').toLowerCase().includes(q) || 
+  renderWorkers(trabajadoresActivos.filter(w =>
+    String(w.nombre || '').toLowerCase().includes(q) ||
+    String(w.cargo || '').toLowerCase().includes(q) ||
     String(w.area || '').toLowerCase().includes(q)
   ));
 });
+document.getElementById('passwordInput')?.addEventListener('keydown', e => { if (e.key === 'Enter') verificarClave(); });
 
-document.getElementById('passwordInput')?.addEventListener('keydown', e => {
-  if (e.key === 'Enter') verificarClave();
-});
+/* aparición suave al hacer scroll */
+(function(){
+  const els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12 });
+  els.forEach(e => io.observe(e));
+})();
 </script>
 </body>
 </html>

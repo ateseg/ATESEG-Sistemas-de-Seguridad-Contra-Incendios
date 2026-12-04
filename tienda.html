@@ -5,10 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cotización de Productos | ATESEG</title>
+<meta name="theme-color" content="#0e0e0f">
 <meta name="description" content="Arma tu lista de extintores, recargas y suministros y solicita tu cotización por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --red:#d22a12;--red-d:#a81d0a;--yel:#f5b800;--grn:#1b8a4b;
@@ -36,7 +37,7 @@ button,input,select{font:inherit;color:inherit}
 .brand{grid-area:brand;display:flex;align-items:baseline;gap:10px;text-decoration:none;color:#fff}
 .brand .back{font-size:1.1rem;opacity:.8}
 .brand b{font-family:'Barlow Condensed',sans-serif;font-size:1.7rem;font-weight:800;letter-spacing:.02em}
-.brand span{font-size:.95rem;opacity:.75}
+.brand span.lbl{font-size:.95rem;opacity:.75}
 .search{grid-area:search;position:relative;max-width:620px;width:100%;justify-self:center}
 .search input{width:100%;height:46px;padding:0 16px 0 44px;border:0;border-radius:10px;background:#fff;color:#14181b;font-size:1rem}
 .search input{transition:box-shadow .2s ease}
@@ -168,7 +169,7 @@ button,input,select{font:inherit;color:inherit}
 @media (max-width:620px){
   .wrap{padding:0 14px}
   .indice{margin:0 -14px;padding:10px 14px}
-  .brand span{display:none}
+  .brand span.lbl{display:none}
   .item{grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:start;padding:10px}
   .ph{width:92px}
   .body h3{font-size:1.2rem}
@@ -184,12 +185,75 @@ button,input,select{font:inherit;color:inherit}
 @keyframes bump{40%{transform:scale(1.4)}}
 @keyframes giro{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* =========================================================
+   ATESEG · estilo técnico-industrial (ROJO · NEGRO · BLANCO)
+   ========================================================= */
+:root{--red:#d7141e;--red-d:#a50e16;--yel:#d7141e;--grn:#1d9a50;--bg:#f3f3f1;--bg2:#e8e8e5;--card:#fff;--ink:#0e0e0f;--muted:#55585e;--line:#d4d4d1;--focus:#d7141e;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace}
+[data-theme="dark"]{--bg:#0e0e0f;--bg2:#1c1d20;--card:#18191b;--ink:#f2f2f0;--muted:#a3a6ab;--line:#2e3034;--focus:#ff3b44}
+body{background-image:linear-gradient(rgba(14,14,15,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(14,14,15,.045) 1px,transparent 1px);background-size:32px 32px}
+[data-theme="dark"] body,body[data-theme="dark"]{background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.2px}
+.hdr{background:#0e0e0f;border-bottom:3px solid var(--red);--focus:#ff3b44}
+.hdr::after{display:none}
+.brand{align-items:center;gap:12px}
+.brand .plate{background:#fff;padding:5px 10px;display:flex;align-items:center;height:46px}
+.brand .plate img{width:140px;height:32px;object-fit:cover;object-position:50% 44%;display:block}
+.brand .back{font-family:var(--mono);font-size:.9rem;opacity:.7}
+.brand span.lbl{font-family:var(--mono);font-size:.7rem;letter-spacing:1.4px;text-transform:uppercase;color:#a3a6ab;line-height:1.3}
+.search input{border-radius:0;font-family:var(--mono);font-size:.92rem}
+.search input:focus-visible{box-shadow:0 0 0 3px var(--red)}
+.tbtn{border-radius:0;border-color:#3a3c41;background:transparent}
+.tbtn:hover{background:var(--red);border-color:var(--red)}
+.tbtn.cart{font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;letter-spacing:1px;text-transform:uppercase}
+.badge{border-radius:0;font-family:var(--mono)}
+.intro{margin-top:26px;padding:34px 30px;background:#0e0e0f;color:#fff;position:relative;overflow:hidden;border-left:6px solid var(--red)}
+.intro::before{content:"";position:absolute;inset:0;background:url('img/obra-gabinete.jpg') right center/42% auto no-repeat;opacity:.35}
+.intro::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e0e0f 45%,rgba(14,14,15,.4));}
+.intro>*{position:relative;z-index:1}
+.intro .code{font-family:var(--mono);font-size:.72rem;letter-spacing:1.6px;text-transform:uppercase;color:#ff5a62;display:inline-flex;align-items:center;gap:10px;margin-bottom:10px}
+.intro .code::before{content:"";width:26px;height:2px;background:#ff5a62}
+.intro p{color:#c9cacc}
+.idx{border-radius:0;font-family:'Barlow Condensed',sans-serif;font-size:1.08rem;letter-spacing:.5px;text-transform:uppercase}
+.idx .n{font-family:var(--mono);font-size:.78rem}
+.idx.on{background:#0e0e0f;color:#fff;border-left-color:var(--red)}
+.idx.on .n{color:#ff5a62}
+.listhead span{font-family:var(--mono);font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.group>h2{border-bottom:1px solid var(--line);padding-bottom:8px}
+.group>h2::before{content:"";width:12px;height:12px;background:var(--red);display:inline-block;align-self:center}
+.group>h2 small{font-family:var(--mono);font-size:.75rem;letter-spacing:1px;text-transform:uppercase}
+.item{border-radius:0;position:relative}
+.item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:transparent;transition:background .2s}
+.item:hover{border-color:var(--ink);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.item:hover::before{background:var(--red)}
+.ph{border-radius:0;background:#fff!important;border:1px solid var(--line)}
+.meta{font-family:var(--mono);font-size:.74rem;letter-spacing:.5px}
+.state::before{border-radius:0}
+.state.ask::before{background:var(--red)}
+.chip span{border-radius:0;font-family:var(--mono);font-size:.8rem}
+.add{border-radius:0;font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;letter-spacing:1px;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px))}
+.add:hover{box-shadow:none}
+.empty{border-radius:0}
+.foot{background:#0e0e0f;color:#a3a6ab;border-top:3px solid var(--red)}
+.foot a{color:#fff}
+.panel{border-radius:0}
+.p-head{background:#0e0e0f;color:#fff;border-bottom:3px solid var(--red)}
+.xbtn{border-radius:0;background:transparent;color:#fff;border-color:#3a3c41}
+.xbtn:hover{background:var(--red)}
+.cap{border-radius:0;background:var(--ink);color:var(--bg);font-family:var(--mono);font-weight:500}
+.step button{border-radius:0}
+.form input{border-radius:0}
+.send{border-radius:0;font-family:'Barlow Condensed',sans-serif;font-size:1.15rem;letter-spacing:1px;text-transform:uppercase}
+.bar{border-radius:0;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;letter-spacing:1px;text-transform:uppercase}
+.toast{border-radius:0;border-left:4px solid var(--red);font-family:var(--mono);font-size:.82rem}
+@media (max-width:900px){.idx{border-radius:0}.idx.on{background:#0e0e0f;color:#fff}.panel{border-radius:0}.intro::before{background-size:auto 100%;opacity:.25}}
+@media (max-width:620px){.brand .plate img{width:110px;height:26px}.brand span.lbl{display:none}.intro{padding:24px 18px}}
 </style>
 </head>
 <body data-theme="light">
 
 <header class="hdr" id="hdr"><div class="wrap hdr-in">
-  <a class="brand" href="index.html" aria-label="Volver al portal ATESEG"><span class="back" aria-hidden="true">←</span><b>ATESEG</b><span>Tienda</span></a>
+  <a class="brand" href="index.html" aria-label="Volver al portal ATESEG"><span class="back" aria-hidden="true">←</span><span class="plate"><img src="logo-ateseg.jpg" alt="ATESEG"></span><span class="lbl">Tienda<br>técnica</span></a>
   <div class="search">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     <input type="search" id="searchProd" placeholder="Buscar por nombre o código" aria-label="Buscar productos" autocomplete="off">
@@ -202,6 +266,7 @@ button,input,select{font:inherit;color:inherit}
 
 <main class="wrap">
   <section class="intro">
+    <span class="code">ATESEG // Catálogo de equipos</span>
     <h1>Cotiza tus productos</h1>
     <p>Selecciona los productos para tu cotización en Santo Domingo. Arma tu lista y envíala por WhatsApp.</p>
   </section>
